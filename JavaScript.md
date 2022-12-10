@@ -24,46 +24,47 @@
 Arrow function syntax may look strange but it's actually simple.
 
 > function callMe(name) { 
-
 > console.log(name);
-
 > }
 
 which you could also write as:
 
 > const callMe = function(name) {
-
 > console.log(name);
-
 > }
 
 becomes:
 
 > const callMe = (name) => {
-
 > console.log(name);
-
 > }
 
-Important:
-When having no arguments, you have to use empty 
-parentheses in the function declaration:
-. const callMe = () => { 
-. console.log('Max!');
-. }
-When having exactly one argument, you may omit the 
-parentheses:
-. const callMe = name => { 
-. console.log(name);
-. }
-When just returning a value, you can use the following 
-shortcut:
-. const returnMe = name => name
+**Important:**
+
+When having **no arguments**, you have to use empty parentheses in the function declaration:
+
+> const callMe = () => { 
+> console.log('Max!');
+> }
+
+When having **exactly one argument**, you may omit the parentheses:
+
+> const callMe = name => { 
+> console.log(name);
+> }
+
+When **just returning a value**, you can use the following shortcut:
+
+> const returnMe = name => name
+
 That's equal to:
-. const returnMe = name => { 
-. return name;
-. }
-Exports & Imports
+> const returnMe = name => { 
+> return name;
+> }
+
+
+
+## Exports & Imports
 In React projects (and actually in all modern JavaScript 
 projects), you split your code across multiple JavaScript 
 files - so-called modules. You do this, to keep each file/ 
