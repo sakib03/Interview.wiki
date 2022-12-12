@@ -80,36 +80,37 @@ You can import **default exports** like this:
 
 `import someNameOfYourChoice from './path/to/file.js';` 
 
-Surprisingly, someNameOfYourChoice is totally up to you.
-Named exports have to be imported by their name:
-import { someData } from './path/to/file.js'; 
+Surprisingly, `someNameOfYourChoice` is totally up to you.
 
-A file can only contain one default and an unlimited amount 
-of named exports. You can also mix the one default with 
-any amount of named exports in one and the same file.
-When importing named exports, you can also import all 
-named exports at once with the following syntax:
-import * as upToYou from './path/to/file.js'; 
+**Named exports** have to be imported by their name:
 
-upToYou is - well - up to you and simply bundles all 
-exported variables/functions in one JavaScript object. For 
-example, if you export const someData = ... (/path/
-to/file.js ) you can access it on upToYou like 
-this: upToYou.someData .
-Classes
-Classes are a feature which basically replace constructor 
-functions and prototypes. You can define blueprints for 
-JavaScript objects with them. 
+`import { someData } from './path/to/file.js';` 
+
+A file can only contain one default and an unlimited amount of named exports. You can also mix the one default with any amount of named exports in one and the same file.
+
+When importing **named exports**, you can also import all named exports at once with the following syntax:
+
+`import * as upToYou from './path/to/file.js';` 
+
+`upToYou` is - well - up to you and simply bundles all exported variables/functions in one JavaScript object. For example, if you `export const someData = ...` (`/path/to/file.js`) you can access it on `upToYou` like this: `upToYou.someData`.
+
+
+
+## Classes
+
+Classes are a feature which basically replace constructor functions and prototypes. You can define blueprints for JavaScript objects with them. 
 
 Like this:
-. class Person {
-. constructor () {
-. this.name = 'Max';
-. }
-. }
-.
-. const person = new Person();
-. console.log(person.name); // prints 'Max'
+
+* class Person {
+* constructor () {
+* this.name = 'Max';
+* }
+* }
+
+const person = new Person();
+console.log(person.name); // prints 'Max'
+
 In the above example, not only the class but also a property 
 of that class (=> name ) is defined. They syntax you see 
 there, is the "old" syntax for defining properties. In modern 
