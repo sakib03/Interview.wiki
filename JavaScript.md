@@ -103,7 +103,7 @@ Classes are a feature which basically replace constructor functions and prototyp
 Like this:
 
 * class Person {
-* constructor () {
+*    constructor () {
 * this.name = 'Max';
 * }
 * }
