@@ -65,22 +65,20 @@ That's equal to:
 
 
 ## Exports & Imports
-In React projects (and actually in all modern JavaScript 
-projects), you split your code across multiple JavaScript 
-files - so-called modules. You do this, to keep each file/ 
-module focused and manageable.
-To still access functionality in another file, you need export
-(to make it available) and import (to get 
-access) statements.
-You got two different types of 
-exports: default (unnamed) and namedexports:
-default => export default ...; 
 
-named => export const someData = ...; 
+In React projects (and actually in all modern JavaScript projects), you split your code across multiple JavaScript files - so-called modules. You do this, to keep each file/module focused and manageable.
 
-You can import default exports like this:
-import someNameOfYourChoice from './path/to/
-file.js'; 
+To still access functionality in another file, you need `export` (to make it available) and `import` (to get access) statements.
+
+You got two different types of exports: **default** (unnamed) and **named** exports:
+
+**default** => `export default ...;` 
+
+**named** => `export const someData = ...;` 
+
+You can import **default exports** like this:
+
+`import someNameOfYourChoice from './path/to/file.js';` 
 
 Surprisingly, someNameOfYourChoice is totally up to you.
 Named exports have to be imported by their name:
