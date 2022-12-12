@@ -108,8 +108,8 @@ Like this:
 * > }
 * }
 
-const person = new Person();
-console.log(person.name); // prints 'Max'
+* const person = new Person();
+* console.log(person.name); // prints 'Max'
 
 In the above example, not only the class but also a property 
 of that class (=> name ) is defined. They syntax you see 
