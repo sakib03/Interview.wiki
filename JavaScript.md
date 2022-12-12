@@ -180,61 +180,59 @@ The spread operator allows you to pull elements out of an array (=> split the ar
 Here's the spread operator used on an object:
 
 * const oldObject = {
-* > name: 'Max'
+* name: 'Max'
 * };
 * const newObject = {
-* > ...oldObject,
-* > age: 28
+* ...oldObject,
+* age: 28
 * };
 
 `newObject` would then be
 
 * {
-* > name: 'Max',
-* > age: 28
+* name: 'Max',
+* age: 28
 * }
 
-The spread operator is extremely useful for cloning arrays 
-and objects. Since both are reference types (and not 
-primitives), copying them safely (i.e. preventing future 
-mutation of the copied original) can be tricky. With the 
-spread operator you have an easy way of creating a 
-(shallow!) clone of the object or array. 
+The spread operator is extremely useful for cloning arrays and objects. Since both are **reference types (and not primitives)**, copying them safely (i.e. preventing future mutation of the copied original) can be tricky. With the spread operator you have an easy way of creating a (shallow!) clone of the object or array. 
 
-Destructuring
-Destructuring allows you to easily access the values of 
-arrays or objects and assign them to variables.
+
+
+## Destructuring
+
+Destructuring allows you to easily access the values of arrays or objects and assign them to variables.
+
 Here's an example for an array:
-. const array = [1, 2, 3];
-. const [a, b] = array;
-. console.log(a); _// prints 1_
-. console.log(b); _// prints 2_
-. console.log(array); _// prints [1, 2, 3]_
+
+* const array = [1, 2, 3];
+* const [a, b] = array;
+* console.log(a); _// prints 1_
+* console.log(b); _// prints 2_
+* console.log(array); _// prints [1, 2, 3]_
+
 And here for an object:
-. const myObj = {
-. name: 'Max',
-. age: 28
-. }
-. const {name} = myObj;
-. console.log(name); _// prints 'Max'_
-. console.log(age); _// prints undefined_
-. console.log(myObj); _// prints {name: 'Max', age: 28}_
-Destructuring is very useful when working with function 
-arguments. Consider this example:
-. const printName = (personObj) => {
-. console.log(personObj.name);
-. }
-. printName({name: 'Max', age: 28}); _// prints 'Max'_
-Here, we only want to print the name in the function but we 
-pass a complete person object to the function. Of course 
-this is no issue but it forces us to call personObj.name 
-inside of our function. We can condense this code with 
-destructuring:
-. const printName = ({name}) => {
-. console.log(name);
-. }
-. printName({name: 'Max', age: 28}); _// prints 'Max'_)
-We get the same result as above but we save some code. 
-By destructuring, we simply pull out the name property and 
-store it in a variable/ argument named name which we then 
-can use in the function body.
+
+* const myObj = {
+* name: 'Max',
+* age: 28
+* }
+* const {name} = myObj;
+* console.log(name); _// prints 'Max'_
+* console.log(age); _// prints undefined_
+* console.log(myObj); _// prints {name: 'Max', age: 28}_
+
+Destructuring is very useful when working with function arguments. Consider this example:
+
+* const printName = (personObj) => {
+* console.log(personObj.name);
+* }
+* printName({name: 'Max', age: 28}); _// prints 'Max'_
+
+Here, we only want to print the name in the function but we pass a complete person object to the function. Of course this is no issue but it forces us to call personObj.name inside of our function. We can condense this code with destructuring:
+
+* const printName = ({name}) => {
+* console.log(name);
+* }
+* printName({name: 'Max', age: 28}); _// prints 'Max'_)
+
+We get the same result as above but we save some code. By destructuring, we simply pull out the `name` property and store it in a variable/ argument named `name` which we then can use in the function body.
