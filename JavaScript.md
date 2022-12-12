@@ -103,9 +103,9 @@ Classes are a feature which basically replace constructor functions and prototyp
 Like this:
 
 * class Person {
-*    constructor () {
-* this.name = 'Max';
-* }
+* > constructor () {
+* > > this.name = 'Max';
+* > }
 * }
 
 const person = new Person();
