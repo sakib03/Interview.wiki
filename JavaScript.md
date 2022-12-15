@@ -243,8 +243,73 @@ We get the same result as above but we save some code. By destructuring, we simp
 
 # Notes
 
+
 ## What is ECMAScript?
 **ECMAScript** is a Standard for scripting languages such as **JavaScript**, JScript, etc. It is a trademark scripting language specification. **JavaScript** is a language based on **ECMAScript**. A standard for scripting languages like **JavaScript**, JScript is **ECMAScript**.
 
+
 ## What are the difference between var, let & const?
 **var** declarations are globally scoped or function scoped while **let and const** are block scoped. **var** variables can be updated and re-declared within its scope; **let** variables can be updated but not re-declared; **const** variables can neither be updated nor re-declared. They are all hoisted to the top of their scope.
+
+
+## What are the new features introduced in ES6?
+* Let & Const
+* Template Strings
+* Spread & Rest Operator
+* Default Function Parameter
+* Arrow Functions
+* Object Literals
+* Destructuring of Arrays & Objects
+* Class Syntax
+* Class Inheritance
+* Generators (Used when function needs a pause – function* and yield & .next())
+
+
+## What are the DataTypes in JavaScript?
+JavaScript is a **dynamic type language**, means you don't need to specify type of the variable because it is dynamically used by JavaScript engine.
+
+**Data types** that are known as **primitive** values in **JavaScript** are numbers, strings, booleans, null, undefined. Objects such as functions and arrays are referred to as **non-primitive** values. The fundamental difference between **primitives and non-primitives** is that **primitives** are immutable and **non-primitives** are mutable.
+
+
+## What are the Operators in JavaScript?
+* Arithmetic Operators: + - * /
+* Assignment Operators: = += -+ *= /=
+* Comparison Operators: == === != !== > >= < <=
+* Logical Operators: && ||
+* Modulus: %
+* Increment/Decrement: ++Prefix Postfix++
+* Ternary Operator: Condition ? True : False
+
+
+## What are the Loops in JavaScript?
+* While, Do While & For Loop
+* break; keyword to break the loop
+* continue; keyword to continue the loop
+
+
+## What are the Scopes in JavaScript?
+* Local Scope (Variable created inside a function)
+* Global Scope (Variable created outside a function)
+* Block Scope (Variable created in a block {})
+
+
+## What are the ways to create an Array in JavaScript?
+* var variable = [];
+* var variable = new Array();
+
+
+## What are the ways to create an Object in JavaScript?
+* var variable = {};
+* var variable = new Object();
+* var variable = Object.create();
+
+
+## What are the Number Methods in JavaScript?
+* toExponential()
+* toFixed()
+* toPrecision()
+> 	Global JavaScript Methods For Converting Variables to Numbers:
+* ParseInt()
+* ParseFloat()
+* Number()
+
