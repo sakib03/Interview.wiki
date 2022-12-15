@@ -236,3 +236,15 @@ Here, we only want to print the name in the function but we pass a complete pers
 * printName({name: 'Max', age: 28}); _// prints 'Max'_)
 
 We get the same result as above but we save some code. By destructuring, we simply pull out the `name` property and store it in a variable/ argument named `name` which we then can use in the function body.
+
+
+
+
+
+# Notes
+
+## What is ECMAScript?
+**ECMAScript** is a Standard for scripting languages such as **JavaScript**, JScript, etc. It is a trademark scripting language specification. **JavaScript** is a language based on **ECMAScript**. A standard for scripting languages like **JavaScript**, JScript is **ECMAScript**.
+
+## What are the difference between var, let & const?
+**var** declarations are globally scoped or function scoped while **let and const** are block scoped. **var** variables can be updated and re-declared within its scope; **let** variables can be updated but not re-declared; **const** variables can neither be updated nor re-declared. They are all hoisted to the top of their scope.
