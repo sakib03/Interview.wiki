@@ -239,9 +239,13 @@ We get the same result as above but we save some code. By destructuring, we simp
 
 
 
+***
+
 
 
 # Notes
+
+[Read more](https://www.w3schools.com/js/default.asp)
 
 
 ## What is ECMAScript?
