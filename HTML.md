@@ -1,3 +1,3 @@
 # Common Question
 
-## What is HTML5 and html API like Video, Audio & Geolocation
+## What is HTML5 and HTML API like Video, Audio & Geolocation
