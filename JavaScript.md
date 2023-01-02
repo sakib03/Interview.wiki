@@ -400,3 +400,9 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Array function inside Const
 ## Super keyword 
 ## CORS headers
+## Event Bubbling
+## Hoisting
+## ES5 to ES6
+## Call, Apply & Bind in JavaScript
+## AJAX call in JavaScript
+## JavaScript promises reject vs throw
