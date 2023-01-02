@@ -382,7 +382,7 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Print pyramid
 ## Write own map function
 ## Write own filter function
-## Remove nested array from an array and print all values in one array
+## Remove nested array from an array and Print all values in one array
 
 
 
