@@ -369,3 +369,34 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 * find()
 * findIndex()
 
+
+
+***
+
+
+
+# Logical Question
+
+## Print number pattern
+## Print star patterns
+## Print pyramid
+## Write own map function
+## Write own filter function
+## Remove nested array from an array and print all values in one array
+
+
+
+# Common Question
+
+## Overloading and Overriding
+## Convert Typescript to JavaScript
+## Getter and Setter in JavaScript
+## Public, Private & Protected Modifiers
+## Interface
+## Inheritance and Types of Inheritance in JavaScript
+## Filter function
+## Sorting inside array of JSON
+## Closure example
+## Array function inside Const
+## Super keyword 
+## CORS headers
