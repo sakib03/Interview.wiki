@@ -1,39 +1,37 @@
 # Common Question
 
 ## Observables and real time examples
-## Child and parent component
-## Child to parent function calling
-## Intercepter in angular
-## How we will call a unique parameter at single place when we need it all apis calling from angular
-## how to call child method from parent in angular
-## what is package.json and angular.json
-## what is html5 and html apis like video, audio , jiolocation
-## what is angular cli and how it works
-## what is css, less, sass, scss
-## what is bootstrap and how it include in angular project
-## what is lint
-## authentication in angular
-## jit and aot
-## promises and promise vs observable
-## reactive forms and rective vs templet form
-## validation in reactive forms and markastouched
-## how to remove validation from reactive forms
-## routing in angular
-## what is pipe
-## what is app module
+## Child and Parent component
+## Child to Parent function calling
+## Interceptor in Angular
+## How we will call a unique parameter at single place when we need it all API calling from angular
+## How to call child method from parent in Angular
+## What is package.json and angular.json
+## What is Angular CLI and how it works
+## How bootstrap can include in Angular project
+## What is Lint
+## Authentication in Angular
+## JIT and AOT
+## Promises and Promise vs Observable
+## Reactive forms and Reactive vs Template Form
+## Validation in Reactive Form and markAsTouched
+## How to remove validation from Reactive Form
+## Routing in Angular
+## What is Pipe
+## What is AppModule
 ## How to communicate between two components with no parent-child relationship?
-## Asyncpipe 
+## AsyncPipe 
 ## Lifecycle hooks
-## Angular directives
-## Dependency injection
-## Directives and how to create custom directives in angular
-## how routing works in angular
-## data binding in angular and types of data binding
-## jwt authentication and parameter used
-## subject in angular
-## canActivate vs canActivate Child
-## services in angular
-## what does @injectable does in services? Is it compulsory?
+## Angular Directives
+## Dependency Injection
+## Directives and how to create custom directives in Angular
+## How routing works in Angular
+## Data binding in Angular and types of data binding
+## JWT authentication and parameter used
+## Subject in Angular
+## CanActivate vs CanActivateChild
+## Services in Angular
+## What does @injectable does in services? Is it compulsory?
 ## Entry components
-## call api parallely in angular
-## can we have multiple http interceptors in angular- yes
+## Call API parallelly in Angular
+## Can we have multiple HTTP Interceptors in Angular - yes
