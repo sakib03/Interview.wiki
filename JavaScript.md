@@ -383,13 +383,13 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write own map function
 ## Write own filter function
 ## Remove nested array from an array and Print all values in one array
+## Convert TypeScript to JavaScript
 
 
 
 # Common Question
 
 ## Overloading and Overriding
-## Convert Typescript to JavaScript
 ## Getter and Setter in JavaScript
 ## Public, Private & Protected Modifiers
 ## Interface
@@ -397,7 +397,7 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Filter function
 ## Sorting inside array of JSON
 ## Closure example
-## Array function inside Const
+## Array function inside CONST
 ## Super keyword 
 ## CORS headers
 ## Event Bubbling
