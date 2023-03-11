@@ -72,3 +72,14 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 ## Entry components
 ## Call API parallelly in Angular
 ## Can we have multiple HTTP Interceptors in Angular - yes
+## Lazy loading in Angular
+**Lazy loading** is the feature of angular which only loads the required javascript modules when a specific route is activated. We can create custom lazy loading modules for lazy loading component.
+
+To **lazy load Angular** modules, use loadChildren (instead of component ) in your AppRoutingModule routes configuration as follows. content_copy const routes: Routes = [ { path: 'items', loadChildren: () => import('./items/items.
+
+
+
+## What are Pure & Impure Pipes
+* A pure pipe is only called when Angular detects a change in the value or the parameters passed to a pipe.
+* An impure pipe is called for every change detection cycle no matter whether the value or parameter(s) changes.
+
