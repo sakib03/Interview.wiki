@@ -16,9 +16,19 @@ Child to Parent is event communication, we need to assign eventEmitter class to 
 
 **@VIEWCHILD : ViewChild allows a parent component to access a child component's content. This is handy when we want to call a child component's function or reference its properties.**
 
+We should use it inside ngAfterViewInit.
+
+Used for DOM manipulation and passing data from child to parent.
+
+When you are using @Input(), for every change the ngOnChanges() will be called which may causes more noise. Using ViewChild() Property decorator that configures a view query. The change detector looks for the first element or the directive matching the selector in the view DOM. If the view DOM changes, and a new child matches the selector, the property is updated. So ViewChild() will not create such noise and is the prefer way over @Input().
+
 
 
 ## Interceptor in Angular
+Interceptor is used between api calls and angular. It is inject using @Injectable in the class in which we implements HttpInterceptor, in which it provides a intercept method which receives request as parameter and passes the request to the processing pipeline.
+
+
+
 ## How we will call a unique parameter at single place when we need it all API calling from angular
 ## How to call child method from parent in Angular
 ## What is package.json and angular.json
