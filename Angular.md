@@ -57,24 +57,33 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 ## What is Pipe
 ## What is AppModule
 **Structure of module.ts file:**
-1.	> import { BrowserModule } from '@angular/platform-browser';  
-2.	> import { NgModule } from '@angular/core';  
-3.	> import { FormsModule } from '@angular/forms';  
-4.	> @NgModule({  
-5.	> > declarations: [  
-6.	> > > AppComponent,  
-7.	> > > HomeComponent,  
-8.	> > > LoginComponent  
-9.	> >  ],  
-10.	> > imports: [  
-11.	> > > BrowserModule,  
-12.	> > > AppRoutingModule,  
-13.	> > > FormsModule,  
-14.	> > ],  
-15.	> > providers: [AuthenticationService],  
-16.	> > bootstrap: [AppComponent]  
-17.	> Exports:[exports modules in case of custom moodules]
+* > import { BrowserModule } from '@angular/platform-browser';  
+* > import { NgModule } from '@angular/core';  
+* > import { FormsModule } from '@angular/forms';  
+* > @NgModule({  
+* > > declarations: [  
+* > > > AppComponent,  
+* > > > HomeComponent,  
+* > > > LoginComponent  
+* > >  ],  
+* > > imports: [  
+* > > > BrowserModule,  
+* > > > AppRoutingModule,  
+* > > > FormsModule,  
+* > > ],  
+* > > providers: [AuthenticationService],  
+* > > bootstrap: [AppComponent]  
+* > Exports:[exports modules in case of custom modules]
 
+Creating **shared modules** allows you to organize and streamline your code. You can put commonly used directives, pipes, and components into one **module** and then import just that **module** wherever you need it in other parts of your application.
+
+Shared modules is used to share the components between modules. We will use
+
+* > exports: [
+* > > SharedComponent
+* > ]
+
+to export the component and then will import the modules which export this component into main module.
 
 
 
