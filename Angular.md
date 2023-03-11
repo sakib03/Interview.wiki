@@ -56,6 +56,28 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 ## Routing in Angular
 ## What is Pipe
 ## What is AppModule
+**Structure of module.ts file:**
+1.	> import { BrowserModule } from '@angular/platform-browser';  
+2.	> import { NgModule } from '@angular/core';  
+3.	> import { FormsModule } from '@angular/forms';  
+4.	> @NgModule({  
+5.	> > declarations: [  
+6.	> > > AppComponent,  
+7.	> > > HomeComponent,  
+8.	> > > LoginComponent  
+9.	> >  ],  
+10.	> > imports: [  
+11.	> > > BrowserModule,  
+12.	> > > AppRoutingModule,  
+13.	> > > FormsModule,  
+14.	> > ],  
+15.	> > providers: [AuthenticationService],  
+16.	> > bootstrap: [AppComponent]  
+17.	> Exports:[exports modules in case of custom moodules]
+
+
+
+
 ## How to communicate between two components with no parent-child relationship?
 ## AsyncPipe 
 ## Lifecycle hooks
@@ -83,3 +105,7 @@ To **lazy load Angular** modules, use loadChildren (instead of component ) in yo
 * A pure pipe is only called when Angular detects a change in the value or the parameters passed to a pipe.
 * An impure pipe is called for every change detection cycle no matter whether the value or parameter(s) changes.
 
+
+
+## Auth Guard in Angular
+**Auth-guard makes use of CanActivate** interface and it checks for if the user is logged in or not. If it returns true, then the execution for the requested route will continue, and if it returns false, that the requested route will be kicked off and the default route will be shown.
