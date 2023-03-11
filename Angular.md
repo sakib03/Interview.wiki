@@ -27,6 +27,8 @@ When you are using @Input(), for every change the ngOnChanges() will be called w
 ## Interceptor in Angular
 Interceptor is used between api calls and angular. It is inject using @Injectable in the class in which we implements HttpInterceptor, in which it provides a intercept method which receives request as parameter and passes the request to the processing pipeline.
 
+By intercepting the HTTP request, we can modify or change the value of the request.
+
 
 
 ## How we will call a unique parameter at single place when we need it all API calling from angular
