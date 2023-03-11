@@ -32,9 +32,19 @@ Interceptor is used between api calls and angular. It is inject using @Injectabl
 ## How we will call a unique parameter at single place when we need it all API calling from angular
 ## How to call child method from parent in Angular
 ## What is package.json and angular.json
+* **package.json** file locates in project root and contains information about your web application. The main purpose of the file comes from its name package, so it'll contain the information about npm packages installed for the project.
+* **angular.json** file locates at the root level of an **Angular** workspace provides workspace-wide and project-specific configuration defaults for build and development tools provided by the **Angular CLI**. Path values given in the configuration are relative to the root workspace folder.
+
+
+
+
 ## What is Angular CLI and how it works
 ## How bootstrap can include in Angular project
 ## What is Lint
+**ng lint run the linting tool** on angular app code. It checks the code quality of angular project specified. It uses TSLint as default linting tool and uses the default configuration available in tslint.json fileLinting is the process of running a program that analyses your code for programmatic and stylistic errors. A Linting tool, or a linter, checks any potential errors in your code such as syntax errors, incorrectly spelled variable names, and many more. This can save time and help you write better code.
+
+
+
 ## Authentication in Angular
 ## JIT and AOT
 ## Promises and Promise vs Observable
