@@ -6,20 +6,17 @@
 
 ## let & const
 
+**let and const basically replace var . You use let instead of var and const instead of var if you plan on never re-assigning this "variable" (effectively turning it into a constant therefore).**
+
 [Read more about let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
 
 [Read more about const](https://developer.mozilla.org/enUS/docs/Web/JavaScript/Reference/Statements/const)
-
-**let and const basically replace var . You use let instead of var and const instead of var if you plan on never re-assigning this "variable" (effectively turning it into a constant therefore).**
 
 
 
 ## ES6 Arrow Functions
 
-[Read more](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
-
 **Arrow functions are a different way of creating functions in JavaScript. Besides a shorter syntax, they offer advantages when it comes to keeping the scope of the this keyword (see [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions#No_binding_of_this)).**
-
 
 Arrow function syntax may look strange but it's actually simple.
 
@@ -61,6 +58,8 @@ That's equal to:
 > const returnMe = name => { 
 > return name;
 > }
+
+[Read more](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
 
 
 
@@ -245,9 +244,6 @@ We get the same result as above but we save some code. By destructuring, we simp
 
 # Notes
 
-[Read more](https://www.w3schools.com/js/default.asp)
-
-
 ## What is ECMAScript?
 **ECMAScript** is a Standard for scripting languages such as **JavaScript**, JScript, etc. It is a trademark scripting language specification. **JavaScript** is a language based on **ECMAScript**. A standard for scripting languages like **JavaScript**, JScript is **ECMAScript**.
 
@@ -368,6 +364,8 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 * lastIndexOf()
 * find()
 * findIndex()
+
+[Read more](https://www.w3schools.com/js/default.asp)
 
 
 
