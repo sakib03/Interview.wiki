@@ -39,7 +39,6 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 
 
 
-
 ## What is Angular CLI and how it works
 ## How bootstrap can include in Angular project
 ## What is Lint
@@ -50,6 +49,15 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 ## Authentication in Angular
 ## JIT and AOT
 ## Promises and Promise vs Observable
+## Reactive forms in Angular
+**Form controls** are the classes that hold the data values and the validations for every form elements.
+
+**Form group** aggregates the value of each form control. If one elements validation is invalid whole form group will be invalid.
+
+**patchValue() method will also set Formcontrol** values from a model but only for those which we have mentioned in the model. So,  it is not necessary to pass all the model info in patchValue() method.
+
+
+
 ## Reactive forms and Reactive vs Template Form
 ## Validation in Reactive Form and markAsTouched
 ## How to remove validation from Reactive Form
@@ -90,14 +98,63 @@ to export the component and then will import the modules which export this compo
 ## How to communicate between two components with no parent-child relationship?
 ## AsyncPipe 
 ## Lifecycle hooks
+
+
+
 ## Angular Directives
+**Directives** can extend, change, modify the behavior of the DOM elements. 
+
+**There are three types of directives:**
+
+Components, Structural and Attribute directives.
+
+
+
 ## Dependency Injection
 ## Directives and how to create custom directives in Angular
 ## How routing works in Angular
 ## Data binding in Angular and types of data binding
 ## JWT authentication and parameter used
 ## Subject in Angular
+Subject is a special type of Observable in RxJs Library in which we can send our data to other components or services. A Subject is like an Observable but can multicast to many observers which means subject is at the same time an Observable and an Observer.
+ 
+**Here are some important points of subjects:**
+
+* A Subject is a Special type of Observable that allows value to be multicasted to many Observers.
+* Subject are like event emitters.
+* No Initial Value.
+* > subject = new Subject<datatype>();
+
+
+
+## What is a Behavior Subject?
+Behavior Subject is similar to subject but only difference is that we can set the initial value .
+ 
+A variant of subject that requires initial value.
+
+* > const subject =new BehaviorSubject(0); // 0 is the initial value.
+
+
+
+## Angular HttpClient
+The **HttpClient** is an **Angular** module that allows your application to communicate with backend services over the HTTP protocol. You can perform all HTTP requests including GET, POST, PUT, PATCH and DELETE.
+
+
+
+## Multicasting in Angular
+In Angular, when we are using the HttpClient module to communicate with a backend service and fetch some data, after fetching the data, we can broadcast it to multiple subscribers, all in one execution. This task of responding with data to multiple subscribers is called multicasting. It is specifically useful when we have multiple parts of our applications waiting for some data. To use multicasting, we need to use an RxJS subject. As observables are unicast, they do not allow multiple subscribers. However, subjects do allow multiple subscribers and are multicast.
+
+
+
 ## CanActivate vs CanActivateChild
+**Auth-guard makes use of CanActivate** interface and it checks for if the user is logged in or not. If it returns true, then the execution for the requested route will continue, and if it returns false, that the requested route will be kicked off and the default route will be shown.
+
+**ProtectRoutes:**
+
+As we learned about guarding routes with CanActivate, we can also protect child routes with the CanActivateChild guard. The CanActivateChild guard works similarly to the CanActivate guard, **but the difference is its run before each child route is activated**. We protected our admin feature module from unauthorized access, but we could also **protect child routes within our feature module**.
+
+
+
 ## Services in Angular
 ## What does @injectable does in services? Is it compulsory?
 ## Entry components
@@ -113,8 +170,3 @@ To **lazy load Angular** modules, use loadChildren (instead of component ) in yo
 ## What are Pure & Impure Pipes
 * A pure pipe is only called when Angular detects a change in the value or the parameters passed to a pipe.
 * An impure pipe is called for every change detection cycle no matter whether the value or parameter(s) changes.
-
-
-
-## Auth Guard in Angular
-**Auth-guard makes use of CanActivate** interface and it checks for if the user is logged in or not. If it returns true, then the execution for the requested route will continue, and if it returns false, that the requested route will be kicked off and the default route will be shown.
