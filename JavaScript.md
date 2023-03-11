@@ -417,3 +417,5 @@ Hoisting is a JavaScript mechanism where variables and function declarations are
 ## Call, Apply & Bind in JavaScript
 ## AJAX call in JavaScript
 ## JavaScript promises reject vs throw
+## What is process.stdout.write
+**process.stdout.write** console in same line.
