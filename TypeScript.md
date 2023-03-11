@@ -1,7 +1,7 @@
 # Common Question
 
 ## localStorage & sessionStorage TypeScript
-* The localStorage and sessionStorage objects, part of the web storage API, are two great tools for saving key/value pairs locally. Using localStorage and sessionStorage for storage is an alternative to using cookies and there are some advantages:
+The localStorage and sessionStorage objects, part of the web storage API, are two great tools for saving key/value pairs locally. Using localStorage and sessionStorage for storage is an alternative to using cookies and there are some advantages:
 * The data is saved locally only and can’t be read by the server, which eliminates the security issue that cookies present.
 * It allows for much more data to be saved (10mb for most browsers).
 * The syntax is straightforward.
