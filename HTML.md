@@ -12,3 +12,4 @@
 ## iframe in HTML.
 ## What are the web sockets?
 ## What is Quirks mode in HTML5
+If we do not include the <!DOCTYPE> element in our HTML page or Document, it will go to Quirks Mode. In this mode, the HTML element depends on the browser. Hence the content will be displayed according to the browser.
