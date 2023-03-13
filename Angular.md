@@ -13,7 +13,6 @@
 ## Hot and cold observables
 ## Content projection
 ## How to set server value to input field
-
 ## Observables and real time examples
 A sequence of event that arrive asynchronously over time. It is an http response that arrives asynchronously. We have to convert the data into an array, then the data is provide only to the component that subscribe to this array
 
