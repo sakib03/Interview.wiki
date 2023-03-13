@@ -56,4 +56,5 @@ The single purpose of a decorator in Angular is to attach metadata to a class.
 
 
 # Logical Question
+
 ## Write some code for a basic class in TypeScript with a constructor and a method.
