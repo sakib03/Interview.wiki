@@ -1,7 +1,9 @@
 # Common Question
 
+## What are the benefits of using Angular?
 ## Architecture of Angular Application
 ## Lifecycle hooks of component and directives
+## What are the basic parts of an Angular application?
 ## Difference between Constructor and ngOnInit
 ## Template variables
 ## Loading strategies in angular(forRoot,forChild)
@@ -13,6 +15,7 @@
 ## Hot and cold observables
 ## Content projection
 ## How to set server value to input field
+## What is [(ngModel)] used for?
 ## Observables and real time examples
 A sequence of event that arrive asynchronously over time. It is an http response that arrives asynchronously. We have to convert the data into an array, then the data is provide only to the component that subscribe to this array
 
