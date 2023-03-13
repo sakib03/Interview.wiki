@@ -1,5 +1,19 @@
 # Common Question
 
+## Architecture of Angular Application
+## Lifecycle hooks of component and directives
+## Difference between Constructor and ngOnInit
+## Template variables
+## Loading strategies in angular(forRoot,forChild)
+## AOT and JIT compilation
+## AUTH guard
+## How to pass common header for each http request
+## How we can set validators to input control
+## Custom validation to controls(setValidators/clearValidators (update value and validity)
+## Hot and cold observables
+## Content projection
+## How to set server value to input field
+
 ## Observables and real time examples
 A sequence of event that arrive asynchronously over time. It is an http response that arrives asynchronously. We have to convert the data into an array, then the data is provide only to the component that subscribe to this array
 
@@ -47,7 +61,6 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 
 
 ## Authentication in Angular
-## JIT and AOT
 ## Promises and Promise vs Observable
 ## Reactive forms in Angular
 **Form controls** are the classes that hold the data values and the validations for every form elements.
@@ -97,7 +110,6 @@ to export the component and then will import the modules which export this compo
 
 ## How to communicate between two components with no parent-child relationship?
 ## AsyncPipe 
-## Lifecycle hooks
 
 
 
