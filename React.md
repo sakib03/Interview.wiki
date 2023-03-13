@@ -7,7 +7,13 @@
 [React.js Deep Dive](https://www.youtube.com/playlist?list=PLxRVWC-K96b0ktvhd16l3xA6gncuGP7gJ)
 
 
+
+
+
 ***
+
+
+
 
 
 # Component Lifecycle
@@ -17,7 +23,13 @@
 ![React Component Life Cycle](https://user-images.githubusercontent.com/17613831/206842625-5a76f028-67df-40f6-baee-93ebcf7a7f53.png)
 
 
+
+
+
 ***
+
+
+
 
 
 # Common Question
