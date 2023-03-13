@@ -398,7 +398,7 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Array function inside CONST
 ## Super keyword 
 ## CORS headers
-## Event Bubbling
+## Event Bubbling and Capturing
 * Event bubbling is the process which relates to the order in which event handlers are called when one element is nested inside a second element, and both elements have registered a listener for the same event. When child event is clicked it will click both child and parent event but if parent event is clicked it will only click parent event. It goes from bottom to top.
 * Event capturing happens from top to bottom i.e. parent first clicked than child.
 * Event capturing happens first than bubbling.
@@ -417,3 +417,10 @@ Hoisting is a JavaScript mechanism where variables and function declarations are
 ## JavaScript promises reject vs throw
 ## What is process.stdout.write
 `process.stdout.write` console in same line.
+
+
+
+## Splice and slice
+## Difference between BOM and DOM
+## Difference between ViewState and SessionState
+## Object.freeze() vs const
