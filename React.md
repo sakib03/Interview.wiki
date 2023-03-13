@@ -58,6 +58,9 @@ You just need to export the store from the module where it created with **create
 
 ## How to use connect() from React Redux?
 ## What is the purpose of "at" symbol in the Redux connect decorator?
+## What is state value and what is properties value?
+## What are the differences of GET / POST / PUT / DELETE?
+## what is the different between typeScript & javaScript? 
 
 
 
