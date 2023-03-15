@@ -61,6 +61,19 @@ You just need to export the store from the module where it created with **create
 ## What is state value and what is properties value?
 ## What are the differences of GET / POST / PUT / DELETE?
 ## What is the different between typeScript & javaScript? 
+## React inter view concepts
+## Life cycle methods
+## Redux and its concepts
+Middleware concept
+React app performance
+DOM - Documents over methods
+Reactjs
+Generator function
+Components
+Unit testing and its libraries
+Hooks
+Trouble shooting / Debugging the performance issue
+Type script files
 
 
 
