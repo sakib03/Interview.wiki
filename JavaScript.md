@@ -390,6 +390,53 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write own filter function
 ## Remove nested array from an array and Print all values in one array
 ## Convert TypeScript to JavaScript
+## Given two strings, return true if they are anagrams of one another
+## Given a string, reverse each word in the sentence
+
+	var string = "Welcome to this Javascript Guide!";
+
+	// Output becomes !ediuG tpircsavaJ siht ot emocleW
+	var reverseEntireSentence = reverseBySeparator(string, "");
+
+	// Output becomes emocleW ot siht tpircsavaJ !ediuG
+	var reverseEachWord = reverseBySeparator(reverseEntireSentence, " ");
+
+	function reverseBySeparator(string, separator) {
+		return string.split(separator).reverse().join(separator);
+	}
+
+
+
+## Remove duplicate elements
+
+	// ES6 Implementation
+	var array = [1, 2, 3, 5, 1, 5, 9, 1, 2, 8];
+
+	Array.from(new Set(array)); // [1, 2, 3, 5, 9, 8]
+
+
+
+## How would you use a closure to create a private counter?
+
+	function counter() {
+		var _counter = 0;
+			// return an object with several functions that allow you
+			// to modify the private _counter variable
+			return {
+				add: function(increment) { _counter += increment; },
+				retrieve: function() { return 'The counter is currently at: ' + _counter; }
+			}
+	}
+
+	// error if we try to access the private variable like below
+	// _counter;
+
+	// usage of our counter function
+	var c = counter();
+	c.add(5); 
+	c.add(9); 
+
+	// now we can access the private variable in the following
 
 
 
@@ -534,3 +581,5 @@ Hoisting is a JavaScript mechanism where variables and function declarations are
 ## Difference between BOM and DOM
 ## Difference between ViewState and SessionState
 ## Object.freeze() vs const
+## Why is it, in general, a good idea to leave the global scope of a website as-is and never touch it?
+Every script has access to the global scope, and if everyone uses the global namespace to define their variables, collisions will likely occur. Use the module pattern (IIFEs) to encapsulate your variables within a local namespace.
