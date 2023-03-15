@@ -522,7 +522,7 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 **Question 6:**
 
     function abc() {
-	   var a = '10';
+		var a = '10';
 	}
 	abc();
 	console.log(a);
