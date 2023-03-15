@@ -64,16 +64,16 @@ You just need to export the store from the module where it created with **create
 ## React inter view concepts
 ## Life cycle methods
 ## Redux and its concepts
-Middleware concept
-React app performance
-DOM - Documents over methods
-Reactjs
-Generator function
-Components
-Unit testing and its libraries
-Hooks
-Trouble shooting / Debugging the performance issue
-Type script files
+## Middleware concept
+## React app performance
+## DOM - Documents over methods
+## Reactjs
+## Generator function
+## Components
+## Unit testing and its libraries
+## Hooks
+## Trouble shooting / Debugging the performance issue
+## Type script files
 
 
 
