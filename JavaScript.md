@@ -529,9 +529,6 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 **Answer:** _Uncaught ReferenceError: a is not defined_
 
-**----------------------------------------------------------------------------------------------------**
-
-
 
 
 
