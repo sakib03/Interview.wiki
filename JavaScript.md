@@ -238,7 +238,11 @@ We get the same result as above but we save some code. By destructuring, we simp
 
 
 
+
+
 ***
+
+
 
 
 
@@ -369,7 +373,11 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 
+
+
 ***
+
+
 
 
 
@@ -382,6 +390,108 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write own filter function
 ## Remove nested array from an array and Print all values in one array
 ## Convert TypeScript to JavaScript
+
+
+
+
+
+***
+
+
+
+
+
+# Code Question
+
+**Question 1:**
+
+    function a(){
+		let a=10;
+		let a=20;
+		console.log(a);
+	}
+	a();
+
+**Answer:** _Uncaught SyntaxError: Identifier 'a' has already been declared"_
+
+**----------------------------------------------------------------------------------------------------**
+
+**Question 2:**
+
+    function a() {
+		var x=1;
+		{
+			var x=2;
+			console.log(x);
+		}
+		console.log(x);
+	}
+	a();
+
+**Answer:** _// 2 2_
+
+**----------------------------------------------------------------------------------------------------**
+
+**Question 3:**
+
+    function a(){
+		let x=1;
+		{
+			let x=2;
+			console.log(x);
+		}
+		console.log(x);
+	}
+	a();
+
+**Answer:** _// 2 1_
+
+**----------------------------------------------------------------------------------------------------**
+
+**Question 4:**
+
+    a={'1':1, '2':2};
+	b={'1':1, '2':2};
+	c=b;
+	if(c==b) alert("i love ckn"); 
+	if(c===b) alert("i hate ckn");
+
+**Answer:** _// i love ckn // i hate ckn_
+
+**----------------------------------------------------------------------------------------------------**
+
+**Question 5:**
+
+    a={'1':1, '2':2};
+	b={'1':1, '2':2};
+
+	if(a==b) alert("i love ckn"); 
+	if(a===b) alert("i hate ckn");
+
+**Answer:** _nothing_
+
+**----------------------------------------------------------------------------------------------------**
+
+**Question 6:**
+
+    function abc() {
+	   var a = '10';
+	}
+	abc();
+	console.log(a);
+
+**Answer:** _Uncaught ReferenceError: a is not defined_
+
+**----------------------------------------------------------------------------------------------------**
+
+
+
+
+
+
+***
+
+
 
 
 
