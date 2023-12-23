@@ -20,44 +20,45 @@
 
 Arrow function syntax may look strange but it's actually simple.
 
-> function callMe(name) { 
-> console.log(name);
-> }
+    function callMe(name) { 
+       console.log(name);
+    }
 
 which you could also write as:
 
-> const callMe = function(name) {
-> console.log(name);
-> }
+    const callMe = function(name) {
+       console.log(name);
+    }
 
 becomes:
 
-> const callMe = (name) => {
-> console.log(name);
-> }
+    const callMe = (name) = {
+       console.log(name);
+    }
 
 **Important:**
 
 When having **no arguments**, you have to use empty parentheses in the function declaration:
 
-> const callMe = () => { 
-> console.log('Max!');
-> }
+    const callMe = () = { 
+       console.log('Max!');
+    }
 
 When having **exactly one argument**, you may omit the parentheses:
 
-> const callMe = name => { 
-> console.log(name);
-> }
+    const callMe = name = { 
+       console.log(name);
+    }
 
 When **just returning a value**, you can use the following shortcut:
 
-> const returnMe = name => name
+    const returnMe = name = name
 
 That's equal to:
-> const returnMe = name => { 
-> return name;
-> }
+
+    const returnMe = name = { 
+       return name;
+    }
 
 [Read more](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
 
@@ -101,65 +102,66 @@ Classes are a feature which basically replace constructor functions and prototyp
 
 Like this:
 
-* class Person {
-* > constructor () {
-* > > this.name = 'Max';
-* > }
-* }
+    class Person {
+       constructor () {
+          this.name = 'Max';
+       }
+    }
 
-* const person = new Person();
-* console.log(person.name); _// prints 'Max'_
+    const person = new Person();
+    console.log(person.name); _// prints 'Max'_
 
 In the above example, not only the class but also a property of that class (=> `name`) is defined. They syntax you see there, is the "old" syntax for defining properties. In modern JavaScript projects (as the one used in this course), you can use the following, more convenient way of defining class properties:
 
-* class Person {
-* > name = 'Max';
-* }
+    class Person {
+       name = 'Max';
+    }
 
-* const person = new Person();
-* console.log(person.name); _// prints 'Max'_
+    const person = new Person();
+    console.log(person.name); _// prints 'Max'_
 
 You can also define methods. Either like this:
 
-* class Person {
-* > name = 'Max';
-* > printMyName () {
-* > > console.log(this.name); _// this is required to refer to the class!_
-* > }
-* }
+    class Person {
+       name = 'Max';
+       printMyName () {
+          console.log(this.name); _// this is required to refer to the class!_
+       }
+    }
 
-* const person = new Person();
-* person.printMyName();
+    const person = new Person();
+    person.printMyName();
 
 Or like this:
 
-* class Person {
-* > name = 'Max';
-* > printMyName = () => {
-* > > console.log(this.name);
-* > }
-* }
+    class Person {
+       name = 'Max';
+       printMyName = () = {
+          console.log(this.name);
+       }
+    }
 
-* const person = new Person();
-* person.printMyName();
+    const person = new Person();
+    person.printMyName();
 
 The second approach has the same advantage as all arrow functions have: The `this` keyword doesn't change its reference.
 
 You can also use **inheritance** when using classes:
-* class Human {
-* > species = 'human';
-* }
 
-* class Person extends Human {
-* > name = 'Max';
-* > printMyName = () => {
-* > >console.log(this.name);
-* > }
-* }
+    class Human {
+       species = 'human';
+    }
 
-* const person = new Person();
-* person.printMyName();
-* console.log(person.species); _// prints 'human'_
+    class Person extends Human {
+       name = 'Max';
+       printMyName = () = {
+          console.log(this.name);
+       }
+    }
+
+    const person = new Person();
+    person.printMyName();
+    console.log(person.species); _// prints 'human'_
 
 
 
