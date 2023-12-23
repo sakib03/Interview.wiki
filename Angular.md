@@ -178,6 +178,7 @@ As we learned about guarding routes with CanActivate, we can also protect child 
 **Lazy loading** is the feature of angular which only loads the required javascript modules when a specific route is activated. We can create custom lazy loading modules for lazy loading component.
 
 To **lazy load Angular** modules, use loadChildren (instead of component ) in your AppRoutingModule routes configuration as follows. 
+
 > const routes: Routes = [ { path: 'items', loadChildren: () => import('./items/items.
 
 
