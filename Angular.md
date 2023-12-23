@@ -80,31 +80,32 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 ## What is Pipe
 ## What is AppModule
 **Structure of module.ts file:**
-* > import { BrowserModule } from '@angular/platform-browser';  
-* > import { NgModule } from '@angular/core';  
-* > import { FormsModule } from '@angular/forms';  
-* > @NgModule({  
-* > > declarations: [  
-* > > > AppComponent,  
-* > > > HomeComponent,  
-* > > > LoginComponent  
-* > >  ],  
-* > > imports: [  
-* > > > BrowserModule,  
-* > > > AppRoutingModule,  
-* > > > FormsModule,  
-* > > ],  
-* > > providers: [AuthenticationService],  
-* > > bootstrap: [AppComponent]  
-* > Exports:[exports modules in case of custom modules]
+
+    import { BrowserModule } from '@angular/platform-browser';  
+    import { NgModule } from '@angular/core';  
+    import { FormsModule } from '@angular/forms';  
+    @NgModule({  
+       declarations: [  
+          AppComponent,  
+          HomeComponent,  
+          LoginComponent  
+       ],  
+       imports: [  
+          BrowserModule,  
+          AppRoutingModule,  
+          FormsModule,  
+       ],  
+       providers: [AuthenticationService],  
+       bootstrap: [AppComponent]  
+    Exports:[exports modules in case of custom modules]
 
 Creating **shared modules** allows you to organize and streamline your code. You can put commonly used directives, pipes, and components into one **module** and then import just that **module** wherever you need it in other parts of your application.
 
 Shared modules is used to share the components between modules. We will use
 
-* > exports: [
-* > > SharedComponent
-* > ]
+    exports: [
+       SharedComponent
+    ]
 
 to export the component and then will import the modules which export this component into main module.
 
@@ -145,7 +146,7 @@ Behavior Subject is similar to subject but only difference is that we can set th
  
 A variant of subject that requires initial value.
 
-* > const subject =new BehaviorSubject(0); // 0 is the initial value.
+    const subject = new BehaviorSubject(0); // 0 is the initial value.
 
 
 
@@ -176,7 +177,8 @@ As we learned about guarding routes with CanActivate, we can also protect child 
 ## Lazy loading in Angular
 **Lazy loading** is the feature of angular which only loads the required javascript modules when a specific route is activated. We can create custom lazy loading modules for lazy loading component.
 
-To **lazy load Angular** modules, use loadChildren (instead of component ) in your AppRoutingModule routes configuration as follows. content_copy const routes: Routes = [ { path: 'items', loadChildren: () => import('./items/items.
+To **lazy load Angular** modules, use loadChildren (instead of component ) in your AppRoutingModule routes configuration as follows. 
+const routes: Routes = [ { path: 'items', loadChildren: () => import('./items/items.
 
 
 
