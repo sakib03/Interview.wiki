@@ -548,7 +548,7 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 
-[ES2015+ cheatsheet](https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3)
+[ES2015+ cheatsheet](https://devhints.io/es6)
 
 
 
