@@ -531,6 +531,15 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 **Answer:** _Uncaught ReferenceError: a is not defined_
 
+**----------------------------------------------------------------------------------------------------**
+
+**Question 7:**
+
+![Print ten times 10](https://github.com/sakib03/Interview/assets/17613831/79526bf1-33a1-487f-bc7c-4ffb36cba68e)
+
+
+**Answer:** _Print ten times :- 10_
+
 
 
 
