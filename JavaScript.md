@@ -1,3 +1,21 @@
+# YouTube Links
+
+[JavaScript Crash Course - Tutorial for Complete Beginners](https://www.youtube.com/watch?v=XIOLqoPHCJ4)
+
+[Advanced JavaScript Crash Course](https://www.youtube.com/watch?v=R9I85RhI7Cg)
+
+[10 JavaScript Features to Know for React/Vue/Angular](https://www.youtube.com/watch?v=-Z0i100x0mc)
+
+
+
+
+
+***
+
+
+
+
+
 # Important Links
 
 [LeetCode](https://leetcode.com/)
