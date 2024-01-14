@@ -6,6 +6,8 @@
 
 [10 JavaScript Features to Know for React/Vue/Angular](https://www.youtube.com/watch?v=-Z0i100x0mc)
 
+[Asynchronous JavaScript Crash Course](https://www.youtube.com/watch?v=exBgWAIeIeg)
+
 
 
 
