@@ -1,6 +1,6 @@
 # YouTube Links
 
-[JavaScript Crash Course - Tutorial for Complete Beginners](https://www.youtube.com/watch?v=XIOLqoPHCJ4)
+[JavaScript Fundamentals Crash Course](https://www.youtube.com/watch?v=XIOLqoPHCJ4)
 
 [Advanced JavaScript Crash Course](https://www.youtube.com/watch?v=R9I85RhI7Cg)
 
