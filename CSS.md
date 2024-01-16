@@ -1,10 +1,6 @@
-# YouTube Links
+# Important Links
 
-[CSS Crash Course](https://youtu.be/Icf5D3fEKbM)
-
-[CSS Flexbox Crash Course](https://youtu.be/z62f2k38s64)
-
-[CSS Grid Crash Course](https://youtu.be/p4Ith5qRM1g)
+[FLEXBOX FROGGY](https://flexboxfroggy.com/)
 
 
 
@@ -16,9 +12,13 @@
 
 
 
-# Important Links
+# YouTube Links
 
-[FLEXBOX FROGGY](https://flexboxfroggy.com/)
+[CSS Crash Course](https://youtu.be/Icf5D3fEKbM)
+
+[CSS Flexbox Crash Course](https://youtu.be/z62f2k38s64)
+
+[CSS Grid Crash Course](https://youtu.be/p4Ith5qRM1g)
 
 
 
