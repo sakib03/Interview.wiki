@@ -1,12 +1,8 @@
-# YouTube Links
+# Important Links
 
-[JavaScript Fundamentals Crash Course](https://www.youtube.com/watch?v=XIOLqoPHCJ4)
+[LeetCode](https://leetcode.com/)
 
-[Advanced JavaScript Crash Course](https://www.youtube.com/watch?v=R9I85RhI7Cg)
-
-[Asynchronous JavaScript Crash Course](https://www.youtube.com/watch?v=exBgWAIeIeg)
-
-[10 JavaScript Features to Know for React/Vue/Angular](https://www.youtube.com/watch?v=-Z0i100x0mc)
+[Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
 
 
 
@@ -18,11 +14,15 @@
 
 
 
-# Important Links
+# YouTube Links
 
-[LeetCode](https://leetcode.com/)
+[JavaScript Fundamentals Crash Course](https://www.youtube.com/watch?v=XIOLqoPHCJ4)
 
-[Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
+[Advanced JavaScript Crash Course](https://www.youtube.com/watch?v=R9I85RhI7Cg)
+
+[Asynchronous JavaScript Crash Course](https://www.youtube.com/watch?v=exBgWAIeIeg)
+
+[10 JavaScript Features to Know for React/Vue/Angular](https://www.youtube.com/watch?v=-Z0i100x0mc)
 
 
 
