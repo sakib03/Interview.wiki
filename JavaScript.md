@@ -24,6 +24,8 @@
 
 [10 JavaScript Features to Know for React/Vue/Angular](https://www.youtube.com/watch?v=-Z0i100x0mc)
 
+[JavaScript Algorithms and Data Structures](https://www.youtube.com/playlist?list=PLC3y8-rFHvwjPxNAKvZpdnsr41E0fCMMP)
+
 
 
 
