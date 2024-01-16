@@ -8,6 +8,8 @@
 
 [The Complete Guide to Micro Frontend with React.js for 2022](https://dev.to/devsmitra/the-complete-guide-to-micro-frontend-with-reactjs-for-2022-36b2)
 
+[When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
+
 
 
 
