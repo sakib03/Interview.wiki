@@ -4,6 +4,10 @@
 
 [Top 50 React Interview Questions](https://medium.com/@duckyprogrammer/top-50-react-interview-questions-interviews-guide-4d1b555c1fdf)
 
+[Interview Questions](https://arc.dev/developer-blog/reactjs-interview-questions/)
+
+[React Lifecycle - Lifecycle of Components](https://www.w3schools.com/react/react_lifecycle.asp)
+
 [When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
 
 [React redux-toolkit with Redux Saga](https://najm-eddine-zaga.medium.com/react-redux-toolkit-with-redux-saga-a1439075743d)
@@ -29,22 +33,6 @@
 [Advanced React Tutorials](https://www.youtube.com/playlist?list=PL7pEw9n3GkoUZX3e9lBbmQqdCpgAWYooz)
 
 [React.js Deep Dive](https://www.youtube.com/playlist?list=PLxRVWC-K96b0ktvhd16l3xA6gncuGP7gJ)
-
-
-
-
-
-***
-
-
-
-
-
-# Component Lifecycle
-
-[Interview Questions](https://arc.dev/developer-blog/reactjs-interview-questions/)
-
-![React Component Life Cycle](https://user-images.githubusercontent.com/17613831/206842625-5a76f028-67df-40f6-baee-93ebcf7a7f53.png)
 
 
 
