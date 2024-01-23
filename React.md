@@ -86,6 +86,9 @@ You just need to export the store from the module where it created with **create
 ## Hooks
 ## Trouble shooting / Debugging the performance issue
 ## Type script files
+## What is prevProps in useState?
+## Can function be used to set a initial value of useState?
+## How can you test a css selector in react? Used any library like react testing library?
 
 
 
