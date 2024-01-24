@@ -637,4 +637,3 @@ Every script has access to the global scope, and if everyone uses the global nam
 
 
 ## What are the differences of GET / POST / PUT / DELETE?
-## What is the different between typeScript & javaScript?
