@@ -707,8 +707,8 @@ Every script has access to the global scope, and if everyone uses the global nam
 
 ## What are the differences of GET / POST / PUT / DELETE?
 ## What is Execution Context?
-## How can we create a method such that every new array should be able to use it.
-## JavaScript Shallow copy & Deep copy:
+## How can we create a method such that every new array should be able to use it?
+## JavaScript Shallow copy & Deep copy
 Shallow Copy - When both the objects pointing same address in the memory.
 
 Deep Copy - When both the objects are independent. Can be done by JSON.parse(JSON.stringify(object)); or lodash.cloneDeep(object);
@@ -717,14 +717,14 @@ Deep Copy - When both the objects are independent. Can be done by JSON.parse(JSO
 
 
 
-## JavaScript EventLoop:
+## JavaScript EventLoop
 An event loop is something that pulls stuff out of the queue and places it onto the function execution stack whenever the function stack becomes empty.
 The event loop is the secret by which JavaScript gives us an illusion of being multithreaded even though it is single-threaded.
 [Read more](https://www.geeksforgeeks.org/what-is-an-event-loop-in-javascript/)
 
 
 
-## Grunt vs Gulp vs Webpack:
+## Grunt vs Gulp vs Webpack
 Grunt and Gulp are task runners, while Webpack is a module bundler. Task runners are basically used to automate tasks in a development process. Some of these tasks include compressing JS files, compiling Sass files, watching out for file changes, minifying files and auto-prefixing. Module bundlers take several modules of the application that each have dependencies and bundle them into static assets. Module bundlers perform the task of task runners, and take several steps further.
 
 The more complex a tool is, the more difficult it is to use it. Being task runners, Gulp and Grunt offer features like code minification, CSS preprocessing, unit testing and a list of others.
