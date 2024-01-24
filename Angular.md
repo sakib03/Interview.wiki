@@ -1,3 +1,21 @@
+# Important Links
+
+[Angular Interview Questions](https://www.interviewbit.com/angular-interview-questions/)
+
+[ANGULAR EVOLUTION – VERSION 1 TO VERSION 9 | VERSION UPDATES](https://www.teclogiq.com/blog/angular-evolution-version1-to-version8/)
+
+[Angular History](https://www.ngdevelop.tech/angular/history/)
+
+
+
+
+
+***
+
+
+
+
+
 # Common Question
 
 ## What are the benefits of using Angular?
