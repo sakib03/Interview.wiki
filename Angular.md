@@ -31,6 +31,7 @@
 # Common Question
 
 ## What are the benefits of using Angular?
+## How does Angular app bootstrap works? What do we need modules for?
 ## Architecture of Angular Application
 Angular architecture is defined in main three layers is **Core layer, Abstraction layer, and Presentation layer**. This is also called High-Level Architecture.
 
@@ -45,6 +46,7 @@ Angular architecture is defined in main three layers is **Core layer, Abstractio
 ## Lifecycle hooks of component and directives
 ## What are the basic parts of an Angular application?
 ## Difference between Constructor and ngOnInit
+## What are ng-template & ng-container? What can we use them for?
 ## Template variables
 ## Loading strategies in angular(forRoot,forChild)
 ## AOT and JIT compilation
