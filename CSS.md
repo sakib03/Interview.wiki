@@ -56,7 +56,9 @@ There are four categories which define the specificity level of a selector:
 ## What is RWD?
 ## What is the CSS Box model and what are its elements?
 ## Positions in CSS
+## Diff b/w inline and inline block
 ## Explain the difference between visibility: hidden and display: none?
 ## align a div at the center of web page
 ## What is tweening?
+## Preprocessors advantage over CSS. Why to use them?
 
