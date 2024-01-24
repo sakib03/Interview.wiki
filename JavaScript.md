@@ -666,7 +666,7 @@ It can be used by 'implements' keyword on a class, where we identify a feature s
 ## Inheritance and Types of Inheritance in JavaScript
 ## Filter function
 ## Sorting inside array of JSON
-## Closure example
+## What is closure and it's example
 ## Array function inside CONST
 ## Super keyword 
 ## CORS headers
@@ -706,6 +706,8 @@ Every script has access to the global scope, and if everyone uses the global nam
 
 
 ## What are the differences of GET / POST / PUT / DELETE?
+## What is Execution Context?
+## How can we create a method such that every new array should be able to use it.
 ## JavaScript Shallow copy & Deep copy:
 Shallow Copy - When both the objects pointing same address in the memory.
 
