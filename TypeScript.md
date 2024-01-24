@@ -60,6 +60,7 @@ The single purpose of a decorator in Angular is to attach metadata to a class.
 
 
 ## ReadOnly TypeScript
+## What is the different between typeScript & javaScript?
 
 
 
