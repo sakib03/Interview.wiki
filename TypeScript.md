@@ -78,7 +78,10 @@ The single purpose of a decorator in Angular is to attach metadata to a class.
 
 
 ## ReadOnly TypeScript
-## What is the different between typeScript & javaScript?
+## What is the different between TypeScript & javaScript?
+## What are the advantages of TypeScript over javaScript? What do we need to do with TypeScript code before we can run it in a browser? When one do you prefer, TS or JS, and why?
+## What are Generics (in TypeScript)? How can we give some constraints to the Generic parameter?
+## What is TypeScript interface and how does it behave at compile time and run time?
 
 
 
