@@ -14,6 +14,8 @@
 
 [Building blocks of Angular](https://medium.com/bycodegarage/building-blocks-of-angular-eafbb289b6d6)
 
+[The Missing Introduction to Angular and Modern Design Patterns](https://medium.com/ngx-rocket/the-missing-introduction-to-angular-and-modern-design-patterns-43e8815c2801)
+
 [Top 10 ways to use Interceptors in Angular](https://medium.com/angular-in-depth/top-10-ways-to-use-interceptors-in-angular-db450f8a62d6)
 
 
