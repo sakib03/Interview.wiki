@@ -55,6 +55,11 @@ Angular architecture is defined in main three layers is **Core layer, Abstractio
 ## Content projection
 ## How to set server value to input field
 ## What is [(ngModel)] used for?
+## What is the difference b/w View Child and Content child?
+## How change detection works in angular?
+## Implementation of state management
+## What is IVY rendering?
+## Difference b/w fork Join and combine Latest
 ## Observables and real time examples
 A sequence of event that arrive asynchronously over time. It is an http response that arrives asynchronously. We have to convert the data into an array, then the data is provide only to the component that subscribe to this array
 
