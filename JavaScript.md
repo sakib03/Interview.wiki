@@ -2,6 +2,8 @@
 
 [Preparing for a Frontend Interview](https://learn.codevolution.dev/p/preparing-for-a-frontend-interview)
 
+[ES2015+ cheatsheet](https://devhints.io/es6)
+
 [LeetCode](https://leetcode.com/)
 
 [Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
@@ -588,8 +590,6 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 
-[ES2015+ cheatsheet](https://devhints.io/es6)
-
 
 
 # Common Question
@@ -633,3 +633,8 @@ Hoisting is a JavaScript mechanism where variables and function declarations are
 ## Object.freeze() vs const
 ## Why is it, in general, a good idea to leave the global scope of a website as-is and never touch it?
 Every script has access to the global scope, and if everyone uses the global namespace to define their variables, collisions will likely occur. Use the module pattern (IIFEs) to encapsulate your variables within a local namespace.
+
+
+
+## What are the differences of GET / POST / PUT / DELETE?
+## What is the different between typeScript & javaScript?
