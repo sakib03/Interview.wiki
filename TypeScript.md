@@ -1,3 +1,21 @@
+# Important Links
+
+[DOM Manipulation](https://www.typescriptlang.org/docs/handbook/dom-manipulation.html)
+
+[Hello World in TypeScript](https://www.geeksforgeeks.org/hello-world-in-typescript-language/)
+
+[How To Use Decorators in TypeScript](https://www.digitalocean.com/community/tutorials/how-to-use-decorators-in-typescript)
+
+
+
+
+
+***
+
+
+
+
+
 # YouTube Links
 
 [ES6 and Typescript Tutorial](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhI0V5mE9Vu6Nm-nap8EcjV)
