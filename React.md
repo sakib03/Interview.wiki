@@ -126,3 +126,58 @@
 	Router.run(routes, function (Handler) {
 	  React.render(<Handler/>, document.getElementById('app'));
 	});
+
+
+
+
+
+***
+
+
+
+
+
+# Article
+
+## There are two ways to render a component without page initialization in React.
+1. `Use the forceUpdate() method.` 
+This method is available on class components and forces a re-render without needing to change the component's state. However, it should be used sparingly, as it can lead to unexpected behavior.
+2. `Use the useRef() hook.`
+This hook allows you to set and reference a value unrelated to the state. You can use this to create a flag that indicates whether the component has been initialized. Then, you can wrap your render function in a conditional that checks the flag. If the flag is not set, you can render the component. Otherwise, you can skip the render.
+
+**Here is an example of how to use the `forceUpdate()` method:**
+
+    class MyComponent extends React.Component {
+        state = {
+            initialized: false,
+        };
+
+        componentDidMount() {
+            this.setState({ initialized: true });
+        }
+
+        render() {
+            if (!this.state.initialized) {
+                return null;
+            }
+
+            return <div>Hello, world!</div>;
+        }
+    }
+
+**Here is an example of how to use the `useRef()` hook:**
+
+    function MyComponent() {
+        const hasPageBeenRendered = useRef(false);
+
+        if (!hasPageBeenRendered.current) {
+            hasPageBeenRendered.current = true;
+
+            return <div>Hello, world!</div>;
+        }
+
+        return null;
+    }
+
+Which method you choose depends on your specific needs. If you need to force a re-render without changing the component's state, then the `forceUpdate()` method is the best option. However, if you need to prevent the component from rendering on the initial page load, then the `useRef()` hook is the better choice.
+
