@@ -483,6 +483,47 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 	// now we can access the private variable in the following
 
 
+## Write a function for the following
+**Question**
+
+`const finalResult = plus(9).minus(2).plus(4).plus(3).minus(5).getResult(); // result  9`
+
+**Answer**
+
+    function plus(x) {
+        let res = x;
+        function add(val){
+            res += val;
+            return this;
+        }
+        function sub(val){
+            res -= val;
+            return this;
+        }
+        function getResult() {
+            return res;
+        }
+        return {
+            plus: add,
+            minus: sub,
+            getResult: getResult,
+        };
+    }
+
+
+
+## Write a function for the following
+**Question**
+
+    arr1=['ab','cd','ef']
+    arr2=['af','ee','ef']
+
+    /* compare those array and check the element are same or not
+    result like // [yes,no,yes]
+    because arr1[0] and arr2[0] have common 'a'
+    arr1[2] and arr2[2] is common
+    try to create solution the above problem */
+
 
 
 
