@@ -10,6 +10,8 @@
 
 [React PrevProps & PrevState in Functional Based Components](https://heymanishjain.medium.com/react-prevprops-prevstate-in-functional-based-components-b4eb13698111)
 
+[Using functions as the Initial State in the useState() Hook in React](https://medium.com/@jscodelover/using-functions-as-the-initial-state-in-the-usestate-hook-in-react-7069cdfcc6ed#:~:text=Function%20as%20initialState&text=%7D-,In%20the%20code%20above%2C%20we're%20using%20the%20useState(),a%20server%20and%20returns%20it.)
+
 [When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
 
 [Optimizing performance in a React app](https://blog.logrocket.com/optimizing-performance-react-app/)
