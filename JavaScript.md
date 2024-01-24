@@ -707,6 +707,9 @@ Every script has access to the global scope, and if everyone uses the global nam
 
 ## What are the differences of GET / POST / PUT / DELETE?
 ## What is Execution Context?
+## What are variable prototyping?
+## What are object prototypes? What are difference between classes and prototypes? What are some potential problems that can arise when using prototypes?
+## What are promises? What do the async/await keywords do? How do we work with promises without async/await keywords?
 ## How can we create a method such that every new array should be able to use it?
 ## JavaScript Shallow copy & Deep copy
 Shallow Copy - When both the objects pointing same address in the memory.
