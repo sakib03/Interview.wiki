@@ -2,6 +2,8 @@
 
 [Learn Web Development](https://web.dev/learn/)
 
+[DOM Manipulation](https://www.typescriptlang.org/docs/handbook/dom-manipulation.html)
+
 [Understanding the Concepts of SEO](https://www.brainpulse.com/search_engine_promotion_india/concepts-of-seo.php)
 
 [Difference between SVG and HTML 5 Canvas](https://www.geeksforgeeks.org/difference-between-svg-and-html-5-canvas/)
@@ -45,3 +47,10 @@
 ## What are the web sockets?
 ## What is Quirks mode in HTML5
 If we do not include the <!DOCTYPE> element in our HTML page or Document, it will go to Quirks Mode. In this mode, the HTML element depends on the browser. Hence the content will be displayed according to the browser.
+
+
+
+## What Is the Difference Between DOM, Shadow DOM and Virtual DOM?
+DOM: Beginners often mislead DOM with what they create as an HTML structure of their website or application. But HTML becomes the DOM after the browser parses it, then it becomes the DOM. The definition says that DOM is an API for HTML or XML documents and it creates a logical structure which can be accessed and manipulated.
+Shadow DOM and Virtual DOM: The only thing which is common for both is that they help with performance issues. Both create a separate instance of the Document Object Model; besides this, both concepts are different. Virtual DOM is creating a copy of the whole DOM object, and Shadow DOM creates small pieces of the DOM object which has their own, isolated scope for the element they represent.
+[Read more](https://www.blog.duomly.com/what-is-the-difference-between-shadow-dom-and-virtual-dom/)
