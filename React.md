@@ -8,15 +8,17 @@
 
 [React Lifecycle - Lifecycle of Components](https://www.w3schools.com/react/react_lifecycle.asp)
 
-[When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
-
 [React PrevProps & PrevState in Functional Based Components](https://heymanishjain.medium.com/react-prevprops-prevstate-in-functional-based-components-b4eb13698111)
 
-[How to Debug React Code: Tips and Tricks for Developers](https://www.turing.com/kb/how-to-debug-react#understanding-react-fundamentals)
+[When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
 
 [Optimizing performance in a React app](https://blog.logrocket.com/optimizing-performance-react-app/)
 
 [React redux-toolkit with Redux Saga](https://najm-eddine-zaga.medium.com/react-redux-toolkit-with-redux-saga-a1439075743d)
+
+[How to test a Component’s CSS styles with React-Testing-Library (RTL) and Styled Components.](https://the-teacher.medium.com/how-to-test-a-react-components-css-styles-with-react-testing-library-rtl-styled-components-43f744334528)
+
+[How to Debug React Code: Tips and Tricks for Developers](https://www.turing.com/kb/how-to-debug-react#understanding-react-fundamentals)
 
 [The Complete Guide to Micro Frontend with React.js for 2022](https://dev.to/devsmitra/the-complete-guide-to-micro-frontend-with-reactjs-for-2022-36b2)
 
@@ -39,32 +41,6 @@
 [Advanced React Tutorials](https://www.youtube.com/playlist?list=PL7pEw9n3GkoUZX3e9lBbmQqdCpgAWYooz)
 
 [React.js Deep Dive](https://www.youtube.com/playlist?list=PLxRVWC-K96b0ktvhd16l3xA6gncuGP7gJ)
-
-
-
-
-
-***
-
-
-
-
-
-# Common Question
-
-## Can we change state inside render?
-You can move logic to componentDidMount. Render is to just render UI. No business logic. It will handle event and delegate to state.
-
-
-
-## Can function be used to set a initial value of useState?
-[Using functions as the Initial State in the useState() Hook in React](https://medium.com/@jscodelover/using-functions-as-the-initial-state-in-the-usestate-hook-in-react-7069cdfcc6ed#:~:text=Function%20as%20initialState&text=%7D-,In%20the%20code%20above%2C%20we're%20using%20the%20useState(),a%20server%20and%20returns%20it.).
-
-To use a function as the initial state, we simply pass the function to the useState() hook instead of a primitive value. In the code above, we're using the useState() hook to create a state variable called data.
-
-
-
-## How can you test a css selector in react? Used any testing library like react testing library?
 
 
 
