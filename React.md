@@ -46,49 +46,12 @@
 
 # Common Question
 
-## Why we use react?
-## What are functional and class based component
-## What are the lifecycle methods of React?
-## What are Higher-Order components?
-## What is the difference between state and props?
-## What is the use of refs?
-## What is Virtual DOM? How Virtual DOM works?
-## What are Higher-Order components?
-## Is it good to use setState() in componentWillMount() method?
-## Why you can't update props in React?
 ## Can we change state inside render?
-## What are the core principles of Redux?
-## Can I dispatch an action in reducer?
-## How to access Redux store outside a component?
-You just need to export the store from the module where it created with **createStore()**. Also, it shouldn't pollute the global window object.
-
-`store = createStore(myReducer);`
-
-`export default store;`
-
-
-
-## How to use connect() from React Redux?
-## What is the purpose of "at" symbol in the Redux connect decorator?
-## What is state value and what is properties value?
-## What are the differences of GET / POST / PUT / DELETE?
-## What is the different between typeScript & javaScript? 
 ## React inter view concepts
-## Life cycle methods
-## Redux and its concepts
-## Middleware concept
-## React app performance
-## DOM - Documents over methods
-## Reactjs
-## Generator function
-## Components
-## Unit testing and its libraries
-## Hooks
 ## Trouble shooting / Debugging the performance issue
-## Type script files
 ## What is prevProps in useState?
 ## Can function be used to set a initial value of useState?
-## How can you test a css selector in react? Used any library like react testing library?
+## How can you test a css selector in react? Used any testing library like react testing library?
 
 
 
