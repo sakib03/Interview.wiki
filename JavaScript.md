@@ -1,12 +1,20 @@
 # Important Links
 
+[LeetCode](https://leetcode.com/)
+
 [Preparing for a Frontend Interview](https://learn.codevolution.dev/p/preparing-for-a-frontend-interview)
 
 [ES2015+ cheatsheet](https://devhints.io/es6)
 
-[LeetCode](https://leetcode.com/)
-
 [Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
+
+[What are Pure Functions and Side Effects in JavaScript?](https://blog.greenroots.info/what-are-pure-functions-and-side-effects-in-javascript)
+
+[JavaScript Theory: Promise vs Observable](https://medium.com/javascript-everyday/javascript-theory-promise-vs-observable-d3087bc1239a)
+
+[Javascript: call(), apply() and bind()](https://medium.com/@omergoldberg/javascript-call-apply-and-bind-e5c27301f7bb)
+
+[Introduction to Object Oriented Programming in JavaScript](https://www.geeksforgeeks.org/introduction-object-oriented-programming-javascript/?ref=lbp)
 
 
 
@@ -639,7 +647,22 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Overloading and Overriding
 ## Getter and Setter in JavaScript
 ## Public, Private & Protected Modifiers
+## Arrow Function
+Basically in the Arrow function, this always represents the object in which the arrow function is defined. Arrow syntax automatically binds this to the surrounding code's context under the hood. In the Arrow function, it is not dependent on how they are invoked but it closes on the surrounding context.
+
+
 ## Interface
+Are basically a specification identifying the related set of properties and methonds.
+It can be used as a data type, where we identify a set of properties for a specific type.
+It can be used by 'implements' keyword on a class, where we identify a feature set by declaring properties and methods, only declarations.
+
+    export interface interfaceName {
+        property: type;
+        method(): type;
+    }
+
+
+
 ## Inheritance and Types of Inheritance in JavaScript
 ## Filter function
 ## Sorting inside array of JSON
@@ -655,13 +678,17 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 
+## Debounce
+Debouncing is a strategy to prevent user to making multiple triggers on any event. A debounce function makes sure that your code is only triggered once per user input. For example, typing in search box, multiple click on save button, etc.
+[Read more](https://www.geeksforgeeks.org/debouncing-in-javascript/)
+
+
 ## Hoisting
 Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their scope before code execution.
 
 
 
 ## ES5 to ES6
-## Call, Apply & Bind in JavaScript
 ## AJAX call in JavaScript
 ## JavaScript promises reject vs throw
 ## What is process.stdout.write
@@ -679,3 +706,20 @@ Every script has access to the global scope, and if everyone uses the global nam
 
 
 ## What are the differences of GET / POST / PUT / DELETE?
+## JavaScript Shallow copy & Deep copy:
+Shallow Copy - When both the objects pointing same address in the memory.
+
+Deep Copy - When both the objects are independent. Can be done by JSON.parse(JSON.stringify(object)); or lodash.cloneDeep(object);
+
+[Read more](https://www.geeksforgeeks.org/what-is-shallow-copy-and-deep-copy-in-javascript/)
+
+
+
+## JavaScript EventLoop:
+An event loop is something that pulls stuff out of the queue and places it onto the function execution stack whenever the function stack becomes empty.
+The event loop is the secret by which JavaScript gives us an illusion of being multithreaded even though it is single-threaded.
+[Read more](https://www.geeksforgeeks.org/what-is-an-event-loop-in-javascript/)
+
+
+
+
