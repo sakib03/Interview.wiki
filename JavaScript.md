@@ -722,4 +722,9 @@ The event loop is the secret by which JavaScript gives us an illusion of being m
 
 
 
+## Grunt vs Gulp vs Webpack:
+Grunt and Gulp are task runners, while Webpack is a module bundler. Task runners are basically used to automate tasks in a development process. Some of these tasks include compressing JS files, compiling Sass files, watching out for file changes, minifying files and auto-prefixing. Module bundlers take several modules of the application that each have dependencies and bundle them into static assets. Module bundlers perform the task of task runners, and take several steps further.
 
+The more complex a tool is, the more difficult it is to use it. Being task runners, Gulp and Grunt offer features like code minification, CSS preprocessing, unit testing and a list of others.
+
+Compared to Grunt or Webpack, Gulp is a lot easier to use. It is possible to start up a project using Gulp in a few minutes. Grunt, however, has less configuration hassle than Webpack.
