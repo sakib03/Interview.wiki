@@ -285,7 +285,7 @@ Services are basically used for making data or logic accessible across the compo
 2) Register a Service with Angular, then Angular creates a single instance for the Service class called SingleTon. Specifically, Angular provides a built-in Injector, register a Service to an Injector and Injector then creates and manages the instance or a SingleTon.
 Then, if our Component needs a Service, it defines a Service in a Component class(constructor) as a dependency, then Angular Injector provides or injects a Service class instance when Component class instantiated, this process is called 'Dependency Injection'.
 
-Dependency Injection: A coding pattern in which a class receives the instance of objects it needs (called dependencies) from and external source (Angular Injector) rather than creating themself.
+**Dependency Injection:** A coding pattern in which a class receives the instance of objects it needs (called dependencies) from and external source (Angular Injector) rather than creating themself.
 
 
 
