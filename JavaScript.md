@@ -534,6 +534,20 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 
+## Write a function for the following
+**Question**
+
+![Question](https://github.com/sakib03/Interview/assets/17613831/982aac59-c6f7-4b63-ba10-7bc6dd0484c3)
+
+
+
+## Write a function for the following
+**Question**
+
+![Question](https://github.com/sakib03/Interview/assets/17613831/c274f741-0213-4be1-b8a0-ebb3397c37e8)
+
+
+
 
 
 ***
