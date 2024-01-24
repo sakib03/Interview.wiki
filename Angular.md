@@ -6,6 +6,8 @@
 
 [Angular History](https://www.ngdevelop.tech/angular/history/)
 
+[Top 10 ways to use Interceptors in Angular](https://medium.com/angular-in-depth/top-10-ways-to-use-interceptors-in-angular-db450f8a62d6)
+
 
 
 
@@ -26,7 +28,6 @@
 ## Template variables
 ## Loading strategies in angular(forRoot,forChild)
 ## AOT and JIT compilation
-## AUTH guard
 ## How to pass common header for each http request
 ## How we can set validators to input control
 ## Custom validation to controls(setValidators/clearValidators (update value and validity)
@@ -95,7 +96,6 @@ By intercepting the HTTP request, we can modify or change the value of the reque
 ## Validation in Reactive Form and markAsTouched
 ## How to remove validation from Reactive Form
 ## Routing in Angular
-## What is Pipe
 ## What is AppModule
 **Structure of module.ts file:**
 
@@ -178,6 +178,13 @@ In Angular, when we are using the HttpClient module to communicate with a backen
 
 
 
+## Angular Auth Guard
+AuthGuard is used to protect the routes from unauthorized access in angular.
+Auth guard provide lifecycle event called canActivate. The canActivate is like a constructor. It will be called before accessing the routes. The canActivate has to return true to access the page. If it returns false, we can not access the page.
+[Read more](https://www.geeksforgeeks.org/auth-guards-in-angular-9-10-11/)
+
+
+
 ## CanActivate vs CanActivateChild
 **Auth-guard makes use of CanActivate** interface and it checks for if the user is logged in or not. If it returns true, then the execution for the requested route will continue, and if it returns false, that the requested route will be kicked off and the default route will be shown.
 
@@ -201,6 +208,165 @@ To **lazy load Angular** modules, use loadChildren (instead of component ) in yo
 
 
 
-## What are Pure & Impure Pipes
-* A pure pipe is only called when Angular detects a change in the value or the parameters passed to a pipe.
-* An impure pipe is called for every change detection cycle no matter whether the value or parameter(s) changes.
+## ANGULAR PIPE
+Pipes are a useful feature in Angular. They are a simple way to transform values in an Angular template. There are some built in pipes, but you can also build your own pipes. A pipe takes in a value or values and then returns a value.
+
+**Stackblitz Example:**
+
+    import { Pipe, PipeTransform } from '@angular/core';
+    @Pipe({
+        name: 'pipeFilter',
+        pure: false
+    })
+    export class FilterPipe implements PipeTransform {
+        transform(data: Array<Map<string, string>>, filters: Array<Ifilter>): Array<Map<string, string>> {
+            let filteredData = Array<Map<string, string>>();
+            for (let row of data) {
+                let exclude: boolean = false;
+                for (let filter of filters) {
+                    if (filter.filter != '' && row.get(filter.header).indexOf(filter.filter) == -1) {
+                        exclude = true;
+                        break;
+                    }
+                }
+                if (!exclude)
+                    filteredData.push(row);
+            }
+            return filteredData;
+        }
+    }
+
+**Notes:**
+
+Pipe can be created by the `@Pipe` Decorator and it has metadata such as name: string, pure: true/false.
+
+Pipe implements PipeTransform 
+
+**By default, pipes are pure.**
+A **pure pipe** is only called when Angular detects a change in the value or the parameters passed to a pipe.
+An **impure pipe** is called for every change detection cycle no matter whether the value or parameter(s) changes.
+[Read more](https://www.netjstech.com/2020/12/pure-impure-pipes-angular.html#:~:text=A%20pure%20pipe%20must%20use,%7B%20return%20a%20%2B%20b%3B%20%7D%3B)
+
+
+
+## ANGULAR ROUTER
+RouterModule register the router service provider, declare the router directives such as router-outlet & routerLink and exposes the configured routes.
+
+RouterModule knows about the configured routes, is by passing .forRoot() method in imports of @NgModule... like RouterModule.forRoot([])
+
+If we are using routing in the application, as router routes the component we won't need a selector because selector is defined to nest a component.
+Routing Implementation:
+
+    1) Configure routes:
+        Define element in head tag <base href="/">
+        Add RouterModule to @NgModule imports array
+        Add each route to the forRoot array, each route definition requires a path & component, example [{path: '...', component:'...', redirectTo: '...', pathMatch: 'full/prefix'}]
+            - Routing Order Matters (top to bottom)
+            - Router 'path' value should not have no leading slash
+            - '' empty path for default route
+            - '**' two asterisk for wildcard route (if no routes matches)
+    2) Tie routes to action:
+        Add 'routerLink' attribute to any clickable element to, like <button [routerLink]="['/...']"></button>
+        First element in routerLink array is a path and all other elements are route parameters.
+        And, instead of routing from template using routerLink, we can route through code as well by using "this.router.navigate(['/...'])", here 'router' is an instance of Router class from '@angular/router'.
+        Then, to get a ActivatedRoute in routed page we can use "this.route.snapshot.paramMap.get('id')", here 'route' is an instance of ActivatedRoute class from '@angular/router'.
+    3) Place the view: 
+        <router-outlet></router-outlet>
+    4) Route Parameter:
+        Example in RouterModule [{path: '.../:id'}] & in routerLink <button [routerLink]="['/...', object.id]"></button>
+	
+Reference Link: https://www.pluralsight.com/guides/forroot-and-forchild-static-methods-on-the-angular-router
+
+
+
+## ANGULAR SERVICE & DEPENDENCY INJECTION
+Services are basically used for making data or logic accessible across the components.
+1) Can create an instance of a Service class and use it. Not recommended, because instance is local to the component so can't share data to other resources and can be problem to mock the service while testing.
+2) Register a Service with Angular, then Angular creates a single instance for the Service class called SingleTon. Specifically, Angular provides a built-in Injector, register a Service to an Injector and Injector then creates and manages the instance or a SingleTon.
+Then, if our Component needs a Service, it defines a Service in a Component class(constructor) as a dependency, then Angular Injector provides or injects a Service class instance when Component class instantiated, this process is called 'Dependency Injection'.
+
+Dependency Injection: A coding pattern in which a class receives the instance of objects it needs (called dependencies) from and external source (Angular Injector) rather than creating themself.
+
+
+
+## OBSERVABLES & RxJS
+RxJS is a library for composing data (asynchronous data) using observables sequences (stream), and transforming that data using an operators.
+
+Observable is a collection of item over time. Unlike an array it doesn't retain and items, however emitted items can be observed over time.
+
+Observables do nothing until we 'subscribe' it. When we subscribe, Observable start begin emitting notifications, there are 3 types of notifications:
+* next: Next item is emitted
+* error: An error occurred and no more items are emitted
+* complete: No more items are emitted
+
+Observable can stop by 'unsubscribe'
+
+Observable are lazy so when we 'subscribe' it's get started, Subscribe method take an optional argument which is an 'observer' object, as name suggest observer object observes the stream and response to 3 types on notification, next,error,complete as mentioned above. We can define the handler function in an observer object to handle the notifications.
+
+**Scenario:**
+
+**Request:** When we call an HTTP GET method it returns an Observable, which will emit notifications, then we Subscribe to start the Observable and the GET request is sent, code continues along...
+
+**Response:** When we have a response from the server, the Observable emits a 'next' notification and we process the emitted response.
+Note: When we request a HTTP GET the Observable emits the entire response as one emitted item, for example a single array of objects.
+
+**Observable Pipe:** Pipe can be used to transform the each emitted item by using Observable operators.
+
+**Example:-**
+
+_Service.ts_
+
+    import { HttpClient, HttpErrorResponse } from "@angular/common";
+    import { Injectable } from "@angular/core";
+    import { Observable, throwError } from "rxjs";
+    import { catchError, tap } from "rxjs/operators";
+    import { IProduct } from "./product";
+    @Injectable({
+        providedIn: 'root'
+    })
+    export class ProductService {
+        private productUrl = 'URL';
+        constructor(private: http: HttpClient) { }
+        getProducts(): Observable<IProduct[]> {
+            return this.http.get<IProduct[]>(this.productUrl).pipe(
+                tap(data => console.log('All: ', JSON.Stringify(data))),
+                catchError(this.handleError)
+            );
+        }
+        private handleError(err: HttpErrorResponse){
+            // Error handling code goes here...
+        }
+    }
+
+_Component.ts_
+
+    import { Component, OnDestroy, OnInit } from '@angular/core';
+    import { IProduct } from "./product";
+    import { ProductService } from "./product.service";
+    import { Subscribtion } from "rxjs";
+    @Component({
+        selector: 'pm-products',
+        templateUrl: './product-list.component.html',
+        styleUrls: ['./product-list.component.css']
+    })
+    export class ProductListComponent implements OnInit, OnDestroy {
+        products: IProduct[] = [];
+        errorMessage: string = '';
+        // In TypeScript we can't declare a variable without assigning a default value, so below variable should be like...
+        // sub: Subscribtion | undefined;
+        sub!: Subscribtion; // or else we can assign like this, which tells TypeScript compiler that will assign value sometime later... 
+                            // known as definite assignment assertion...
+                            // To prevent null or undefined errors in template use "safe navigation operator (?)", example {{ product?.id }}
+        constructor(private: productService: ProductService) { }
+        ngOnInit(): void {
+            this.sub = this.productService.getProducts().subscribe({
+                next: products => this.products = products,
+                error: err => this.errorMessage = err
+            });
+        }
+        ngOnDestroy(): void {
+            this.sub.unsubscribe();
+        }
+    }
+
+Reference Link: https://medium.com/javascript-everyday/javascript-theory-promise-vs-observable-d3087bc1239a
