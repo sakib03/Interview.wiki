@@ -6,6 +6,14 @@
 
 [Angular History](https://www.ngdevelop.tech/angular/history/)
 
+[Angular Architecture Pattern](https://medium.com/nonstopio/angular-architecture-pattern-bc69f9c3372c#:~:text=Angular%20architecture%20is%20defined%20in,also%20called%20High%2DLevel%20Architecture.)
+
+[Angular and Observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282#:~:text=Angular%20uses%20the%20Observer%20pattern,promises%2C%20but%20with%20some%20differences.)
+
+[Angular Routing Events](https://medium.com/@TheAkshayKolte/angular-routing-events-e914478c9c)
+
+[Building blocks of Angular](https://medium.com/bycodegarage/building-blocks-of-angular-eafbb289b6d6)
+
 [Top 10 ways to use Interceptors in Angular](https://medium.com/angular-in-depth/top-10-ways-to-use-interceptors-in-angular-db450f8a62d6)
 
 
@@ -22,6 +30,16 @@
 
 ## What are the benefits of using Angular?
 ## Architecture of Angular Application
+Angular architecture is defined in main three layers is **Core layer, Abstraction layer, and Presentation layer**. This is also called High-Level Architecture.
+
+**Presentation Layer** — This layer is mainly responsible for the design and user interface. Here we are defining all our angular components. It is displaying all templates and handling user events. Presentation layer also responsible for Unidirectional data flow (It means we have parents and children concept for components).
+
+**Abstraction layer** — The abstraction layer decouples the presentation layer from the core layer. This layer will behave as a mediator and the facade for the presentation layer. It means that it will expose an API and coordinate the communication between presentation layer components and the core of the application. For example, here we call services to have data communication between template and core layer.
+
+**Core layer** — This layer is the innermost layer of an application, though all outside communication happens here. In this layer, one can place all state management, core modules, and services. The core layer is responsible for encapsulating the state and behavior of an application. In angular, we have services to write all API calls which contain @Injectable to inject APIs to communicate with outside. All services lie in the core layer. In this layer, we could also place any validators, mappers, or more advanced use-cases that require manipulating many slices of our UI state.
+
+
+
 ## Lifecycle hooks of component and directives
 ## What are the basic parts of an Angular application?
 ## Difference between Constructor and ngOnInit
@@ -205,6 +223,19 @@ As we learned about guarding routes with CanActivate, we can also protect child 
 To **lazy load Angular** modules, use loadChildren (instead of component ) in your AppRoutingModule routes configuration as follows. 
 
 > const routes: Routes = [ { path: 'items', loadChildren: () => import('./items/items.
+
+
+
+## Angular Command
+npm install -g @angular/cli
+
+ng new apm-new --prefix pm
+
+
+
+## View Encapsulation
+In Angular, a component's styles can be encapsulated within the component's host element so that they don't affect the rest of the application.
+[Read more](https://angular.io/guide/view-encapsulation)
 
 
 
