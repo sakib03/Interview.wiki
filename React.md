@@ -47,10 +47,13 @@
 # Common Question
 
 ## Can we change state inside render?
-## React inter view concepts
 ## Trouble shooting / Debugging the performance issue
 ## What is prevProps in useState?
 ## Can function be used to set a initial value of useState?
+[Using functions as the Initial State in the useState() Hook in React](https://medium.com/@jscodelover/using-functions-as-the-initial-state-in-the-usestate-hook-in-react-7069cdfcc6ed#:~:text=Function%20as%20initialState&text=%7D-,In%20the%20code%20above%2C%20we're%20using%20the%20useState(),a%20server%20and%20returns%20it.)
+
+
+
 ## How can you test a css selector in react? Used any testing library like react testing library?
 
 
