@@ -244,7 +244,8 @@
         o Web Push Notification
         o Caching/Offline Support
         o Media API
-    • Does the application use different types of Browser APIs - Caching, LocalStorage, WebRTC, Geolocation? Etc., refer the link for other APIs (https://developer.mozilla.org/enUS/docs/Web/API)
+    • Does the application use different types of Browser APIs - Caching, LocalStorage, WebRTC, 
+    Geolocation? Etc., refer the link for other APIs (https://developer.mozilla.org/enUS/docs/Web/API)
     • Other possible parameters to judge the complexity –
         o Lines of Code (Loc)
         o Number of modules and components created
