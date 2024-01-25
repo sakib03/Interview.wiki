@@ -38,6 +38,29 @@
 
 # JavaScript
 
+## Variables, Scope, Data Types, operators, loops, if statements, error handling  and functions. Execution Context (this). [Call, Apply, Bind]
+## Differentiating factors in ES5 and ES6
+## Events and Event Handling, DOM manipulation
+## Object Prototype, Prototypal Inheritance, Closure
+## Async Programming - Event Loop and how it works, Macro and Micro tasks,
+## Callbacks and setTimeOut, Promises, chaining promises, [Promise.all, Promise.race ], error handling, async / await
+## Testing: POV on different type of tests, Different libraries (TL, Jest, Enzyme, Karma, Jasmine)
+
+## Patterns, Module Systems & Principles
+### Singleton, Factory functions, Module, Prototype, PubSub, Observable
+### Common JS, UMD, AMD
+### 12-factor app, SOLID, DRY principles
+
+## FUNCTIONAL PROGRAMMING: Pure Functions / Side Effects / Purifying closures, Point-free style, Composition / Compound functions, Immutability, Map / Reduce / Filter, Higher-order functions, Currying / Composing
+## PWA - App Manifest, Caching & Service Workers, Background Sync, Push Notifications, Workbox
+
+## Tooling:
+### Webpack / Parcel / Rollup - config from-ground setup, Code Splitting, Tree Shaking, Fedration, Loaders and plugins
+### Transpilation using tools like Babel
+### Understands GIT hooks and can use them.
+### Code bundling/minification/production ready assets using Webpack
+### ESLint, Husky and other static code analysis tools
+
 
 
 
