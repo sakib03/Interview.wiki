@@ -75,3 +75,47 @@
 [Event Loop](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 
 [Web Browser Event Loop](https://www.youtube.com/watch?v=cCOL7MC4Pl0)
+
+
+
+
+
+***
+
+
+
+
+
+# Framework Round
+
+## React
+
+[React Get Started](https://reactjs.org/docs/getting-started.html)
+
+[Fundamentals of Redux](https://egghead.io/courses/fundamentals-of-redux-course-from-dan-abramov-bd5cc867)
+
+[React](https://kentcdodds.com/blog/)
+
+[Atomic Web Design](https://bradfrost.com/blog/post/atomic-web-design/)
+
+[React Game](https://www.smashingmagazine.com/2021/05/get-started-whac-a-mole-react-game/)
+
+## Angular
+
+[Angular](https://angular.io/docs)
+
+[Angular Basics](https://egghead.io/courses/angular-basics-888f)
+
+[Angular Applications](https://egghead.io/courses/build-performant-and-progressive-angular-applications-78032ff5)
+
+## Node, DevOps & Cloud Basics
+
+[Authentication & Authorization](https://www.udacity.com/course/authentication-authorization-oauth--ud330)
+
+[Node Best Practices](https://github.com/goldbergyoni/nodebestpractices)
+
+[Software Architecture](https://betterprogramming.pub/how-to-design-a-web-application-software-architecture-101-df568b88da76)
+
+[Web Architecture](https://medium.com/storyblocks-engineering/web-architecture-101-a3224e126947)
+
+[Microservice Architecture](https://microservices.io/)
