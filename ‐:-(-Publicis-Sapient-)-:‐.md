@@ -267,6 +267,23 @@
 
 # Question
 
+## Temporal Dead Zone
+## Context in JavaScript (this keyword)
+## Configure gulp from scratch
+## Call, Apply & Bind
+## Tree shaking, follow up question
+## DevOps
+## Callback Function
+## Callback vs Promises
+## Media Query & Mobile First
+## Image src set
+## Web Accessibility / Diversity & Inclusion
+## Solid & Dry Principles
+## Design Pattern - JavaScript
+## ARIA Tags
+## Code compliance check tools
+## Screen Reader (read allowed function)
+
 
 
 
