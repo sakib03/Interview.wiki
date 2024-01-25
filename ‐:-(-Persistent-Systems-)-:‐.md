@@ -34,6 +34,45 @@
 
 
 
+# TypeScript
+
+## Types and declarations
+### What is Tuple type, what purpose it serves?
+### Can check on usages of Enum, default and custom numbering
+### What is the use case of unknown or never when we already have undefined and null.
+### Use of ‘as’ operator
+### How to do Type Assertion.
+### Difference between readonly and const.
+### Use cases of union type
+### Use cases of intersection type
+## Classes and accessors
+### What are the different access modifiers?
+### What is protected access modifiers?
+### What is the default access modifier for method?
+### What is the default access modifier for field?
+## Abstract classes
+## Common OOPS concepts and implementation
+## Decorators: class, method, accessor, property and parameter decorators.
+## Generics and usages of interfaces, what problem it solves.
+### How to define optional properties
+### Check if he is aware of using class and function as types in interface
+### Indexable types
+### How to extend interface, can I extend multiple interfaces in a class/interface.
+## TypeScript compiler configurations
+### How to exclude files from TypeScript compiler?
+### How to enable SourceMap to be generated after compilation?
+### Check understanding related module system and transpilation.
+
+
+
+
+
+***
+
+
+
+
+
 # React
 
 
@@ -47,6 +86,54 @@
 
 
 # Angular
+
+## CLI features and operations
+## Create library project, configure and lifecycle
+## Bundle splitting and optimization 
+## Configurations, angular.json, tsconfig.json files
+## Modular angular architecture
+## Unidirectional data flow
+## Attribute and structural directives
+## Component life cycle hooks
+## RxJS, observables
+### Unicasting and multicasting
+### Subject and different types of subjects
+### Common operators
+### Understanding marble diagram
+## Smart/application-level/container component vs dump/presentation component/pure component, division of responsibility and communication between container and presentation component.
+## Template binding syntax and validation
+## Reactive forms, validation and custom validator
+## Change detection and ChangeDetectorRef
+## Route guards, Pre-loads and lazy loading
+## @viewChild and @contentChild decorators
+## Dynamic components and ng-template
+## @Host, @Hostbinding and exportAs
+## State management using RxJS and NgRx
+## Dependency injection and zones
+## Development tools to analyze the production bundle
+## Bundle optimization debugging tools
+## Security features provided by Angular to avoid XSS type attacks
+## Content Security Policy Support.
+## Server-side rendering
+### What is SSR, how to setup and what purpose it serves
+### AOT vs SSR
+### What if application has window, document and location?
+### How to check if rendering environment is browser or server (isPlatformBrowser, isPlatformServer)
+### What if a directive uses ElementRef, will it work with SSR if not then alternate?
+### How static, navigation and data requests work in SSR
+## Unit testing and related modules
+### How and why to mock a service?
+### What is test runner, what purpose it serves?
+### What is Protractor?
+### How to mock a component input and output?
+### Which utility is used to create Angular testing module?
+### Which method is used to create and Angular component under test?
+### Difference between unit, integration and E2E tests.
+### Common best practices while writing unit test cases?
+### How to check coverage?
+### What are the configs to enforce minimum % of code coverage? And how to configure it?
+### How to mock a module?
+### How to test async service?
 
 
 
