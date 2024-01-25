@@ -134,15 +134,15 @@
 ### State keeping inside a functional component - how? What newer hooks can be used? 
 ## Functional and class components 
 ### What are the factors that differentiate between the two? 
-### Use cases For functional components Vs the functional components? 
-### What does ReactS recommend between the two? 
-### What problems are solved by using the functional components Vs using the class components in Reacts? 
+### Use cases for functional components Vs the class components? 
+### What does ReactJS recommend between the two? 
+### What problems are solved by using the functional components Vs using the class components in ReactJS? 
 ## Life cycle methods - enumerate all and ask for purpose of each. 
 ### What different Life Cycles methods can be implemented by a class component? 
 ### Mount and update life cycle method 
 ### Performance checks in update cycle 
 ## Enumerate all important hooks 
-### Advantages of using ReactS Hooks 
+### Advantages of using ReactJS Hooks 
 ### Purpose of useState and how it's used 
 ### Purpose of useRef and how it's used 
 ### Purpose of useReducer 
@@ -153,7 +153,7 @@
 ### Can I create a custom hook? If yes, then how? 
 ## State management 
 ### Pure function 
-### Concepts of Action, reducer and store 
+### Concepts of Action, Reducer and Store 
 ### Handling async call 
 ### Middleware 
 ## Routing and important modules 
