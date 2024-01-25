@@ -127,6 +127,57 @@
 
 # React
 
+## Props, state and immutability 
+### What are props? What is State? 
+### Usage of props 
+### State keeping inside a class component - how? 
+### State keeping inside a functional component - how? What newer hooks can be used? 
+## Functional and class components 
+### What are the factors that differentiate between the two? 
+### Use cases For functional components Vs the functional components? 
+### What does ReactS recommend between the two? 
+### What problems are solved by using the functional components Vs using the class components in Reacts? 
+## Life cycle methods - enumerate all and ask for purpose of each. 
+### What different Life Cycles methods can be implemented by a class component? 
+### Mount and update life cycle method 
+### Performance checks in update cycle 
+## Enumerate all important hooks 
+### Advantages of using ReactS Hooks 
+### Purpose of useState and how it's used 
+### Purpose of useRef and how it's used 
+### Purpose of useReducer 
+### What is useEffect hook, how to configure it to run only once, how to use it for side effect optimization 
+### Purpose of useContext hook and how to use it. 
+### Purpose of useCallback hook and how to use it. 
+### Purpose of useMemo hook and how to use it.
+### Can I create a custom hook? If yes, then how? 
+## State management 
+### Pure function 
+### Concepts of Action, reducer and store 
+### Handling async call 
+### Middleware 
+## Routing and important modules 
+## Data binding 
+## Virtual and Actual DOM 
+## Event handlers 
+## HOC, Refs with class and functional component 
+## What is prop drilling and how to avoid it? 
+## Ask to elaborate how to make http calls 
+### How to create http interceptors 
+### Can I abort fetch API call? if yes, then how 
+### How to send custom headers 
+### Fetch API vs Axios. 
+## Controlled and uncontrolled component 
+## Form and Validation, check experience on any third-party library like Formica etc. 
+## Unit testing, Jest and enzyme 
+## Code splitting and bundle optimization
+## Related modules like Redux-Saga and Redux-Thunk 
+### How to setup Redux-Thunk 
+### What is the use of Redux-Thunk? 
+### What is the use of withExtraArgument function in Redux-Thunk? 
+### How Thunk function helps in SSR 
+## Server-side rendering and hydration concept
+
 
 
 
