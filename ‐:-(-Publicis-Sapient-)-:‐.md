@@ -100,6 +100,8 @@
 
 [React Game](https://www.smashingmagazine.com/2021/05/get-started-whac-a-mole-react-game/)
 
+[Universal React](https://pagesource.github.io/universal-react-docs/)
+
 ## Angular
 
 [Angular](https://angular.io/docs)
