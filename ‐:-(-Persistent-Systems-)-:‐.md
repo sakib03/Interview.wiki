@@ -1,5 +1,10 @@
 # HTML
 
+## How browser renders HTML and JS?
+## HTML forms and elements
+## Drag and Drop
+## Messaging API
+
 
 
 
@@ -12,6 +17,21 @@
 
 # CSS
 
+## Responsive vs Adoptive web page
+## Creating responsive template
+## Basic CSS concepts: positioning, Units, CSS Grid, Flexbox
+## Basic understanding of CSS pre-processors
+## Nesting of style classes
+## Check usages of Mixin and syntax.
+## Common LESS/SCSS functions
+## How to integrate LESS/SCSS with any application
+## DOM manipulation, challenges & Shadow DOM
+## Check experience on 3rd party libraries like Bootstrap, Materialize CSS, Tailwind etc.
+### Check which version and features candidate is aware of?
+### Using and customizing themes
+### Typography support
+### Mobile specific features and responsiveness
+
 
 
 
@@ -23,6 +43,38 @@
 
 
 # JavaScript
+
+## Datatypes, Variables and declaration
+### Datatypes and type conversion
+### Scope of a variable
+### Scope, activation and concept of temporal dead zone.
+### Closures, bound and free variables
+## Strings, string manipulation and template literals
+## DOM Manipulation using JS
+## for-of, for-in loops, pros and cons
+## Prototype chain 
+## Classes
+### Public and private
+### Extend
+### Static
+## Arrays 
+### Array manipulation
+### Array functions
+### Iteration, transformation, find, map, filter etc.
+### Sorting
+### Map, Set, WeakMap and WeakSet
+## ES6 and beyond
+### Usages of symbols
+### Async and await
+### For-await-of loop
+### Modules in ES5 and ES6 respectively
+### Named and default import, export
+### Naming modules
+### Destructuring: arrays, objects and nested
+### Promises
+### ES6 syntax, functions and operators
+## Creating and parsing JSON
+## Web Workers
 
 
 
@@ -149,10 +201,12 @@
 
 ## Years of Experience
 
-    • We expect minimum 2 Years of Angular experience, at any level of the expertise
+    • We expect minimum 2 Years of HTML, CSS, JavaScript and Angular experience, at any level of the expertise
+    • Pure JavaScript project experience should NOT be counted or mixed with other technologies
     • In Absolute terms, candidate should have been involved in writing Angular code for continuous 
     or in-patches for a minimum of 2 years
-    • At 1 years – Beginner’ Grade, Between 2-3 – ‘Intermediate’ Grade, 3+ - ‘Expert’ Grade
+    • At 2 years – Beginner’ Grade, Between 2-6 – ‘Intermediate’ Grade, 6+ - ‘Expert’ Grade
+    • For Angular: At 1 years – Beginner’ Grade, Between 2-3 – ‘Intermediate’ Grade, 3+ - ‘Expert’ Grade
 
 
 ## Type of Experience
@@ -166,6 +220,7 @@
 
 ## Types of Projects and Applications Built
 
+    • Is the project based on MVC and component-based framework/libraries?
     • How complex the application is? (Refer the section “Complexity of the Applications” below to 
     judge complexity)
     • What other libraries/modules being used?
@@ -189,6 +244,7 @@
         o Web Push Notification
         o Caching/Offline Support
         o Media API
+    • Does the application use different types of Browser APIs - Caching, LocalStorage, WebRTC, Geolocation? Etc., refer the link for other APIs (https://developer.mozilla.org/enUS/docs/Web/API)
     • Other possible parameters to judge the complexity –
         o Lines of Code (Loc)
         o Number of modules and components created
@@ -231,6 +287,11 @@
         o Different type of Caching methodology
         o Compression
         o Reverse proxy
+    • Experience on optimization and delivery
+        o Different type of Caching methodology
+        o Bundle and data compression
+    • Understanding of web application performance constraints
+        o Best practices
     • Understanding of SPA performance constraints
         o Tools and methods of analysis
         o Drill down the problem areas
