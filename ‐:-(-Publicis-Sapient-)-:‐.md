@@ -1,12 +1,20 @@
 # HTML
 
-## Request lifecycle, Atomic design, Design Systems
-## Sementic HTML, DOM
-## Forms and Validations
-## Media - Responsive Images, Audio and Video
-## Browser Side Storage, Workers, and Caching- Local, Session, Cookies, IndexDb, WebSQL
-## Service Workers, Web Workers
-## SEO basics
+## Can you name some HTML5 features/APIs?
+## Do you understand what semantic markup is and how do you follow it in your code?
+## What are data- attributes good for?
+## What do you understand by Web Workers / What purpose do they serve?
+## What is a manifest file in context of PWA(Progressive Web App)?
+## How do you disable/enable pinch-zoom for your web app?
+
+## HTML | Templating
+### Request lifecycle, Atomic design, Design Systems
+### Sementic HTML, DOM
+### Forms and Validations
+### Media - Responsive Images, Audio and Video
+### Browser Side Storage, Workers, and Caching- Local, Session, Cookies, IndexDb, WebSQL
+### Service Workers, Web Workers
+### SEO basics
 
 
 
@@ -20,11 +28,31 @@
 
 # CSS
 
-## CSSOM, Rules, Selectors and Property values, Cascading, Inheritance, Specificity
-## Responsive Design (Mobile and Desktop first), Media Queries
-## Layout -  [float, flex, grid], display, postitioning
-## Animations and transalations- Basics, SVG
-## Processors / Preprocessors, Frameworks, CSS-in-JS
+## Any exposure to CSS preprocessors?
+## Any CSS framework?
+## Do you understand CSS specificity?
+## Describe BFC (Block Formatting Context) and how it works.
+## Describe pseudo-elements and discuss what they are used for.
+
+## RESPONSIVE DEVELOPMENT
+### Any experience in Responsive? How do you achieve responsive behavior? What breakpoints and viewports do you support for responsive? How do you handle landscape vs portrait Views using media queries?
+### What is your approach for a Responsive implementation
+### What is Responsive Grid System?
+### How do you handle responsive foreground Images / assets?
+ 
+## ACCESSIBILITY
+### What is Accessibility? What are the different standards to achieve accessibility?
+### What are ARIA-tags ?
+### What build tools have you incorporated to test for code level accessibility compliance ?
+### What are the accessibility testing/screen reading tools you have used?
+### How do you make Input field accessible?
+
+## CSS / processors & Responsive
+### CSSOM, Rules, Selectors and Property values, Cascading, Inheritance, Specificity
+### Responsive Design (Mobile and Desktop first), Media Queries
+### Layout -  [float, flex, grid], display, postitioning
+### Animations and transalations- Basics, SVG
+### Processors / Preprocessors, Frameworks, CSS-in-JS
 
 
 
@@ -38,13 +66,24 @@
 
 # JavaScript
 
-## Variables, Scope, Data Types, operators, loops, if statements, error handling  and functions. Execution Context (this). [Call, Apply, Bind]
-## Differentiating factors in ES5 and ES6
-## Events and Event Handling, DOM manipulation
-## Object Prototype, Prototypal Inheritance, Closure
-## Async Programming - Event Loop and how it works, Macro and Micro tasks,
-## Callbacks and setTimeOut, Promises, chaining promises, [Promise.all, Promise.race ], error handling, async / await
-## Testing: POV on different type of tests, Different libraries (TL, Jest, Enzyme, Karma, Jasmine)
+## Which JS design patterns have you used/familiar with?
+## What is “closure” in javascript? Can you provide an example?
+## ES6: What do you understand by the temporal dead zone?
+## Do you know what does “Context” mean in JavaScript? How do you change the Context of a given function?
+## What is your experience with JS frameworks/ Libraries, which ones are you comfortable with?
+## Have you used any front- end build/automation tools/frameworks?
+## Have you used or familiar with automated testing in JS? Have you written unit/end to end test cases in JS? (Test driven Development)
+## What do you understand by Tree Shaking?
+## What is a call back function? What are promises – what problem does it solve?
+
+## OOJS / Functional JS
+### Variables, Scope, Data Types, operators, loops, if statements, error handling  and functions. Execution Context (this). [Call, Apply, Bind]
+### Differentiating factors in ES5 and ES6
+### Events and Event Handling, DOM manipulation
+### Object Prototype, Prototypal Inheritance, Closure
+### Async Programming - Event Loop and how it works, Macro and Micro tasks,
+### Callbacks and setTimeOut, Promises, chaining promises, [Promise.all, Promise.race ], error handling, async / await
+### Testing: POV on different type of tests, Different libraries (TL, Jest, Enzyme, Karma, Jasmine)
 
 ## Patterns, Module Systems & Principles
 ### Singleton, Factory functions, Module, Prototype, PubSub, Observable
@@ -71,8 +110,33 @@
 
 
 
-# TypeScript
+# React
 
+## What are React Hooks?
+## What is useState() in React?
+## What is prop drilling? How can you avoid it?
+## What do you understand by side effects?
+## How do you pass the data to React component from Redux store?
+## What are middlewares and why are they used in React Redux?
+
+## PROGRAMMING
+### SOLID principles. Explain any 2
+### Can you please explain the DRY principle?
+### Explain Null vs Undefined in Javascript
+### How do you secure your Javascript code? What is CSRF (Cross-Site Request Forgery)? What do you understand with XSS (Cross Site Scripting)?
+ 
+## CACHING
+### What are the different layers of caching that you have implemented / have experience of?
+### How are Cookies and local storage different?
+ 
+## PERFORMANCE
+### How will you measure performance of any site?
+### What do you understand by performance metrices like TTFB, TTI, FCP and FMP?
+### What is the diff between FCP and FMP?
+### What build tools have you incorporated to test for quality of CSS and JS during development.
+### Mention some approaches for reducing HTTP requests on page?
+### Do you think JS files added inside the body tag can impact page rendering? If yes – then how can we make them unblocking?
+### How can one find out the Execution scope and order of functions with their time taken using some tool?
 
 
 
@@ -83,7 +147,13 @@
 
 
 
-# React
+# TypeScript
+
+## Web Basics, HTML / CSS / OOJS	
+### Semantic Markup, RWD, Responsive Images, Atomic Design, Design System, OOJS Concepts, Closures, DOM manipulation
+
+## TypeScript	
+### Using types, classes, interfaces, generics.
 
 
 
@@ -96,6 +166,68 @@
 
 
 # Angular
+ 
+## Components	
+### Creating custom components, Splitting an application into components
+### View encapsulation
+### ViewChild
+### Component lifecycle & lifecycle hooks
+
+## Data Binding	
+### Types of data binding - String interpolation, Property, Event & 2-way binding
+### Component communication using data binding
+
+## Directives	
+### Using in-built Attribute & Structural directives
+### Creating custom directives
+### Renderer, HostListener & HostBinding
+
+## Pipes	
+### Using in-built pipes, parametrization & chaining
+### Creating custom pipes
+### The async pipe
+
+## Services	
+### Need for Services, Service instances
+### Component communication using services
+
+## Modules	
+### Angular modules, Feature & Shared modules
+### Eagerly & Lazy loaded modules
+
+## Routing & Guards	
+### Routing configuration & navigation
+### Route params, Query params and Fragments
+### Redirection & Wildcard routes
+### Guards - canActivate, canDeactivate & Resolve
+
+## Observables	
+### Creating & Subscribing to Observables
+### Chaining, Cancellation & Error handling
+### Subjects and different types of subjects
+### RxJS Operators
+
+## Forms	
+### Template-driven & Reactive forms
+### Form validation, Built-in & Custom validators
+
+## HTTP	
+### GET and POST requests
+### Response transformation, Error handling
+### Interceptors for request and response
+
+## Unit testing	
+### Test setup, code coverage
+### Testing components & services
+
+## Tooling	
+### Linting, code formatting, unit testing, git hooks, CI/CD integration
+
+## State Management	
+### State management using NgRx or any other library
+
+## Server-side rendering	
+### SSR using Angular Universal
 
 
 
@@ -108,6 +240,20 @@
 
 
 # NFRs
+
+## Performance
+### Compression, Caching / CDN / Expirations, HTTP Headers, JS Profiling (CPU/MEM), HTTP2, Universal View State, Perf Analysis / Log monitoring tools
+### Basic perf testing: lighthouse, webpagetests. Awareness of metrices like TTFB, TTI and their possible high no. causes
+
+## Security: SSL/TLS, CORS, XSS, CSRF, Access / Refresh Tokens / Encryptions, Validations / Encoding, HTTP Cookies / Sec. Headers, Sessions / Authentication / Authorization / protect user data, RBAC, ABAC
+## Accessibility: Understands A/ AA / AAA accessibility guidelines and write code adhering to meet the accessibility benchmarks, , Has a fair understanding to make dynamic content accessible with ARIA, Uses enhanced techniques to meet accessibility standards viz: skip navigation, no js etc. Creating accesible forms, content and best practices
+
+## DevOps
+### Gulp/Grunt - create tasks / custom scripts,  Webpack / Parcel / Rollup - config from-ground setup, Code Splitting, Loaders and plugins, Understands GIT hooks and can use them. - Code bundling/minification/production ready assets using Webpack etc,  Test Case runners. Docker, Vagrant and the differences.
+### - integrate plugins like sitespeed.io to ensure performance related checks on the pages
+### Logging Standards: Can customize logging framework to extend to create own formats with additional data like session id, hostname for log statements.
+
+## Estimation / Planning: Check understanding of top-down / bottom-up approaches and how estimations are refined over time, WBS / Poker. Planning for tracks, traging etc
 
 
 
