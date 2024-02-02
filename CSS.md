@@ -37,8 +37,6 @@
 ## What is CSS, LESS, SASS & SCSS
 ## What is Bootstrap
 ## Responsive Web Design
-## What is a CSS selector?
-## What is the difference between class selectors and id selectors? 
 ## What is Specificity?
 If there are two or more CSS rules that point to the same element, the selector with the highest specificity value will "win", and its style declaration will be applied to that HTML element.
 
@@ -54,13 +52,6 @@ There are four categories which define the specificity level of a selector:
 
 
 
-## Pseudo-classes and pseudo elements
 ## What is RWD?
-## What is the CSS Box model and what are its elements?
-## Positions in CSS
-## Diff b/w inline and inline block
-## Explain the difference between visibility: hidden and display: none?
-## align a div at the center of web page
-## What is tweening?
 ## Preprocessors advantage over CSS. Why to use them?
 
