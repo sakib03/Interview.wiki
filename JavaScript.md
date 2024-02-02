@@ -22,6 +22,8 @@
 
 [Introduction to Object Oriented Programming in JavaScript](https://www.geeksforgeeks.org/introduction-object-oriented-programming-javascript/?ref=lbp)
 
+[Debouncing in javaScript](https://www.geeksforgeeks.org/debouncing-in-javascript/)
+
 
 
 
@@ -665,7 +667,6 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 # Common Question
 
 ## Overloading and Overriding
-## Getter and Setter in JavaScript
 ## Public, Private & Protected Modifiers
 ## Arrow Function
 Basically in the Arrow function, this always represents the object in which the arrow function is defined. Arrow syntax automatically binds this to the surrounding code's context under the hood. In the Arrow function, it is not dependent on how they are invoked but it closes on the surrounding context.
@@ -686,25 +687,8 @@ It can be used by 'implements' keyword on a class, where we identify a feature s
 ## Inheritance and Types of Inheritance in JavaScript
 ## Filter function
 ## Sorting inside array of JSON
-## What is closure and it's example
 ## Array function inside CONST
-## Super keyword 
 ## CORS headers
-## Event Bubbling and Capturing
-* Event bubbling is the process which relates to the order in which event handlers are called when one element is nested inside a second element, and both elements have registered a listener for the same event. When child event is clicked it will click both child and parent event but if parent event is clicked it will only click parent event. It goes from bottom to top.
-* Event capturing happens from top to bottom i.e. parent first clicked than child.
-* Event capturing happens first than bubbling.
-* Use capture is set to true to enable event capturing.
-
-
-
-## Debounce
-Debouncing is a strategy to prevent user to making multiple triggers on any event. A debounce function makes sure that your code is only triggered once per user input. For example, typing in search box, multiple click on save button, etc.
-[Read more](https://www.geeksforgeeks.org/debouncing-in-javascript/)
-
-
-## Hoisting
-Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their scope before code execution.
 
 
 
