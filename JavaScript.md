@@ -22,7 +22,7 @@
 
 [Introduction to Object Oriented Programming in JavaScript](https://www.geeksforgeeks.org/introduction-object-oriented-programming-javascript/?ref=lbp)
 
-[Debouncing in javaScript](https://www.geeksforgeeks.org/debouncing-in-javascript/)
+[Debouncing in JavaScript](https://www.geeksforgeeks.org/debouncing-in-javascript/)
 
 
 
