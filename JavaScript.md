@@ -689,19 +689,11 @@ It can be used by 'implements' keyword on a class, where we identify a feature s
 ## Sorting inside array of JSON
 ## Array function inside CONST
 ## CORS headers
-
-
-
-## ES5 to ES6
-## AJAX call in JavaScript
-## JavaScript promises reject vs throw
 ## What is process.stdout.write
 `process.stdout.write` console in same line.
 
 
 
-## Splice and slice
-## Difference between BOM and DOM
 ## Difference between ViewState and SessionState
 ## Object.freeze() vs const
 ## Why is it, in general, a good idea to leave the global scope of a website as-is and never touch it?
@@ -710,10 +702,8 @@ Every script has access to the global scope, and if everyone uses the global nam
 
 
 ## What are the differences of GET / POST / PUT / DELETE?
-## What is Execution Context?
 ## What are variable prototyping?
 ## What are object prototypes? What are difference between classes and prototypes? What are some potential problems that can arise when using prototypes?
-## What are promises? What do the async/await keywords do? How do we work with promises without async/await keywords?
 ## How can we create a method such that every new array should be able to use it?
 ## JavaScript Shallow copy & Deep copy
 Shallow Copy - When both the objects pointing same address in the memory.
