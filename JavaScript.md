@@ -4,7 +4,13 @@
 
 [Preparing for a Frontend Interview](https://learn.codevolution.dev/p/preparing-for-a-frontend-interview)
 
+[JavaScript Interview Questions & Answers](https://github.com/sudheerj/javascript-interview-questions)
+
+[ECMAScript Features - ES2015/ES6 to ES2023/ES14](https://github.com/sudheerj/ECMAScript-features)
+
 [ES2015+ cheatsheet](https://devhints.io/es6)
+
+[JavaScript Design Patterns](https://www.patterns.dev/#patterns)
 
 [Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
 
