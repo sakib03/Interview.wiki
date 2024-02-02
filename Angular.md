@@ -4,6 +4,10 @@
 
 [Angular Interview Questions](https://www.interviewbit.com/angular-interview-questions/)
 
+[Angular-Interview-Questions](https://github.com/Yonet/Angular-Interview-Questions)
+
+[RxJS: (Angular folks - Few operator to know !)](https://blog.angular-university.io/rxjs-higher-order-mapping/)
+
 [ANGULAR EVOLUTION – VERSION 1 TO VERSION 9 | VERSION UPDATES](https://www.teclogiq.com/blog/angular-evolution-version1-to-version8/)
 
 [Angular History](https://www.ngdevelop.tech/angular/history/)
