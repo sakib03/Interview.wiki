@@ -12,17 +12,21 @@
 
 [JavaScript Design Patterns](https://www.patterns.dev/#patterns)
 
-[Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
-
-[What are Pure Functions and Side Effects in JavaScript?](https://blog.greenroots.info/what-are-pure-functions-and-side-effects-in-javascript)
-
 [JavaScript Theory: Promise vs Observable](https://medium.com/javascript-everyday/javascript-theory-promise-vs-observable-d3087bc1239a)
 
 [Javascript: call(), apply() and bind()](https://medium.com/@omergoldberg/javascript-call-apply-and-bind-e5c27301f7bb)
 
+[JavaScript EventLoop](https://www.geeksforgeeks.org/what-is-an-event-loop-in-javascript/)
+
+[JavaScript Shallow copy & Deep copy](https://www.geeksforgeeks.org/what-is-shallow-copy-and-deep-copy-in-javascript/)
+
 [Introduction to Object Oriented Programming in JavaScript](https://www.geeksforgeeks.org/introduction-object-oriented-programming-javascript/?ref=lbp)
 
 [Debouncing in JavaScript](https://www.geeksforgeeks.org/debouncing-in-javascript/)
+
+[What are Pure Functions and Side Effects in JavaScript?](https://blog.greenroots.info/what-are-pure-functions-and-side-effects-in-javascript)
+
+[Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
 
 
 
@@ -705,22 +709,6 @@ Every script has access to the global scope, and if everyone uses the global nam
 ## What are variable prototyping?
 ## What are object prototypes? What are difference between classes and prototypes? What are some potential problems that can arise when using prototypes?
 ## How can we create a method such that every new array should be able to use it?
-## JavaScript Shallow copy & Deep copy
-Shallow Copy - When both the objects pointing same address in the memory.
-
-Deep Copy - When both the objects are independent. Can be done by JSON.parse(JSON.stringify(object)); or lodash.cloneDeep(object);
-
-[Read more](https://www.geeksforgeeks.org/what-is-shallow-copy-and-deep-copy-in-javascript/)
-
-
-
-## JavaScript EventLoop
-An event loop is something that pulls stuff out of the queue and places it onto the function execution stack whenever the function stack becomes empty.
-The event loop is the secret by which JavaScript gives us an illusion of being multithreaded even though it is single-threaded.
-[Read more](https://www.geeksforgeeks.org/what-is-an-event-loop-in-javascript/)
-
-
-
 ## Grunt vs Gulp vs Webpack
 Grunt and Gulp are task runners, while Webpack is a module bundler. Task runners are basically used to automate tasks in a development process. Some of these tasks include compressing JS files, compiling Sass files, watching out for file changes, minifying files and auto-prefixing. Module bundlers take several modules of the application that each have dependencies and bundle them into static assets. Module bundlers perform the task of task runners, and take several steps further.
 
