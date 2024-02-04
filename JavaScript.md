@@ -24,6 +24,8 @@
 
 [Debouncing in JavaScript](https://www.geeksforgeeks.org/debouncing-in-javascript/)
 
+[Callbacks vs Promises in JavaScript](https://makimo.com/blog/callbacks-vs-promises-in-javascript/)
+
 [What are Pure Functions and Side Effects in JavaScript?](https://blog.greenroots.info/what-are-pure-functions-and-side-effects-in-javascript)
 
 [Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
