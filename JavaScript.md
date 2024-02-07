@@ -505,6 +505,8 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 	// now we can access the private variable in the following
 
 
+## Write a function to create a new object with consolidated values of FullName & Address from an existing array of objects having values like Name, FirstName, LastName, Street, City & PIN.
+
 ## Write a function for the following
 **Question**
 
