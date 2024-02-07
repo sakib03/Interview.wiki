@@ -301,9 +301,6 @@ Shadow DOM and Virtual DOM: The only thing which is common for both is that they
 
 ## Overloading and Overriding
 ## Public, Private & Protected Modifiers
-## Arrow Function
-Basically in the Arrow function, this always represents the object in which the arrow function is defined. Arrow syntax automatically binds this to the surrounding code's context under the hood. In the Arrow function, it is not dependent on how they are invoked but it closes on the surrounding context.
-
 ## Interface
 Are basically a specification identifying the related set of properties and methonds.
 It can be used as a data type, where we identify a set of properties for a specific type.
@@ -325,6 +322,8 @@ It can be used by 'implements' keyword on a class, where we identify a feature s
 
 ## Difference between ViewState and SessionState
 ## Object.freeze() vs const
+`const` prevents reassignment. `Object.freeze()` prevents mutability.
+
 ## Why is it, in general, a good idea to leave the global scope of a website as-is and never touch it?
 Every script has access to the global scope, and if everyone uses the global namespace to define their variables, collisions will likely occur. Use the module pattern (IIFEs) to encapsulate your variables within a local namespace.
 
