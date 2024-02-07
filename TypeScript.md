@@ -32,62 +32,6 @@
 
 
 
-# Common Question
-
-
-
-
-## Does TypeScript support optional parameter in function (yes with ?)
-**TypeScript provides a Optional parameters feature.** By using Optional parameters features, we can declare some parameters in the function optional, so that client need not required to pass value to optional parameters. We need to add a question mark "?" at the end of parameter name to mark this parameter optional. Below is the syntax.
-
-* > function functionName(par1: number, par2?: number) {
-* > > // Code goes here...
-* > }
-
-Optional parameters always come last in the parameter list of function. We can not put optional parameter first and then required parameters in the function.
-
-
-
-## Decorators in TypeScript
-A **Decorator** is a special kind of declaration that can be attached to a class declaration, method, accessor, property, or parameter.
-
-Decorators use the form `@expression`, where `expression` must evaluate to a function that will be called at run-time with information about the decorated declaration.
-
-The single purpose of a decorator in Angular is to attach metadata to a class.
-
-**There are four types of decorator:**
-* Class decorators-@component
-* Property-@input
-* Method-@hostlistner
-* Parameter-@inject
-
-
-
-## Does TypeScript support Overloading
-## Components of TypeScript
-**Three components of typescript:**
-* Language
-* The TypeScript Compiler
-* The TypeScript Language Services
-
-
-
-## ReadOnly TypeScript
-## What is the different between TypeScript & javaScript?
-## What are the advantages of TypeScript over javaScript? What do we need to do with TypeScript code before we can run it in a browser? When one do you prefer, TS or JS, and why?
-## What are Generics (in TypeScript)? How can we give some constraints to the Generic parameter?
-## What is TypeScript interface and how does it behave at compile time and run time?
-
-
-
-
-
-***
-
-
-
-
-
 # Logical Question
 
 ## Write some code for a basic class in TypeScript with a constructor and a method.
