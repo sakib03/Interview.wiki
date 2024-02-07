@@ -322,7 +322,7 @@ It can be used by 'implements' keyword on a class, where we identify a feature s
 
 ## Difference between ViewState and SessionState
 ## Object.freeze() vs const
-`const` prevents reassignment. `Object.freeze()` prevents mutability.
+`Object.freeze()` prevents mutability. `const` prevents reassignment.
 
 ## Why is it, in general, a good idea to leave the global scope of a website as-is and never touch it?
 Every script has access to the global scope, and if everyone uses the global namespace to define their variables, collisions will likely occur. Use the module pattern (IIFEs) to encapsulate your variables within a local namespace.
