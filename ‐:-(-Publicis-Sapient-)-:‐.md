@@ -288,10 +288,11 @@
 ## What is HTML5 Web Storage? Explain localStorage and sessionStorage
 ## What are the web sockets?
 ## What is Server side and Client side rendering mechanism?
+## Can we have multiple header and footer in HTML?
+Yes, but with a catch. The W3 documents state that the tags represent the header and footer areas of their nearest ancestor section. I would recommend having as many as your want, but only 1 of each for each "section" of your page, i.e. body, section etc.
+
 ## What is Quirks mode in HTML5?
 If we do not include the <!DOCTYPE> element in our HTML page or Document, it will go to Quirks Mode. In this mode, the HTML element depends on the browser. Hence the content will be displayed according to the browser.
-
-
 
 ## What Is the Difference Between DOM, Shadow DOM and Virtual DOM?
 DOM: Beginners often mislead DOM with what they create as an HTML structure of their website or application. But HTML becomes the DOM after the browser parses it, then it becomes the DOM. The definition says that DOM is an API for HTML or XML documents and it creates a logical structure which can be accessed and manipulated.
