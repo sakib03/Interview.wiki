@@ -53,7 +53,7 @@ In this design web designers design the user interface of a website in such a ma
 
 In this design web designers design the user interface of a website in such a manner that it creates different layouts of the web page for the different devices. so based on the screen size of the device it loads the layout of the page. it creates the different layouts for different devices like screen size as for 320px, 480px, 760px, 960px, 1200px, 1600px. for different sizes of mobile screens, tablet screens, and many more devices it depicts the size of layouts of the screen and displays the content of the page. web designers have to work more because they have to develop six different pages.
 
-(Difference between responsive design and adaptive design)[https://www.geeksforgeeks.org/difference-between-responsive-design-and-adaptive-design/]
+[Difference between responsive design and adaptive design](https://www.geeksforgeeks.org/difference-between-responsive-design-and-adaptive-design/)
 
 ## Creating responsive template
 ## Basic CSS concepts: positioning, Units, CSS Grid, Flexbox
