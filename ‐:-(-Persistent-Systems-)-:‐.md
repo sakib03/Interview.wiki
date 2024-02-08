@@ -10,9 +10,14 @@ Steps involved in HTML page rendering:
 4. Layout Phase
 5. Painting Phase
 
-[Read more](https://dev.to/anuradha9712/how-does-a-browser-render-a-webpage-2en8)
+[How does a Browser render a Webpage?](https://dev.to/anuradha9712/how-does-a-browser-render-a-webpage-2en8)
+
 
 ## HTML forms and elements
+The `<form>` element is a container for different types of input elements, such as: text fields, checkboxes, radio buttons, submit buttons, etc.
+All the different form elements are covered in this chapter: [HTML Form Elements](https://www.w3schools.com/html/html_form_elements.asp).
+
+
 ## Drag and Drop
 ## Messaging API
 
