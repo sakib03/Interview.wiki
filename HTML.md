@@ -2,7 +2,7 @@
 
 [Learn Web Development](https://web.dev/learn/)
 
-[How does a Browser render a Webpage?](https://dev.to/anuradha9712/how-does-a-browser-render-a-webpage-2en8)
+[How browser rendering works — behind the scenes](https://blog.logrocket.com/how-browser-rendering-works-behind-scenes/)
 
 [Understanding the Concepts of SEO](https://www.brainpulse.com/search_engine_promotion_india/concepts-of-seo.php)
 
