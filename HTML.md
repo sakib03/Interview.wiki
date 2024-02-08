@@ -2,6 +2,8 @@
 
 [Learn Web Development](https://web.dev/learn/)
 
+[How does a Browser render a Webpage?](https://dev.to/anuradha9712/how-does-a-browser-render-a-webpage-2en8)
+
 [Understanding the Concepts of SEO](https://www.brainpulse.com/search_engine_promotion_india/concepts-of-seo.php)
 
 [Difference between SVG and HTML 5 Canvas](https://www.geeksforgeeks.org/difference-between-svg-and-html-5-canvas/)
