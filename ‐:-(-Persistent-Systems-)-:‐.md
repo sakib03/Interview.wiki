@@ -20,8 +20,7 @@ All the different form elements are covered in this chapter: [HTML Form Elements
 
 ## Drag and Drop
 Drag and drop is a very common feature. It is when you "grab" an object and drag it to a different location.
-
-[HTML Drag/Drop](https://www.w3schools.com/html/html5_draganddrop.asp)
+* [HTML Drag/Drop](https://www.w3schools.com/html/html5_draganddrop.asp)
 
 Other HTML APIs:
 * [HTML Geolocation](https://www.w3schools.com/html/html5_geolocation.asp)
