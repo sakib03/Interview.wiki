@@ -4,11 +4,11 @@
 When the browser reads the HTML document, whenever it encounters an HTML element, it creates a JS object called a Node. Eventually, all html elements will be converted to a Node. After the browser has created nodes from the HTML document, it has to create a "tree-like" structure of these node objects.
 
 Steps involved in HTML page rendering:
-* Construction of DOM
-* Construction of CSSOM
-* Construction of Render tree
-* Layout Phase
-* Painting Phase
+1. Construction of DOM
+2. Construction of CSSOM
+3. Construction of Render tree
+4. Layout Phase
+5. Painting Phase
 
 [Read more](https://dev.to/anuradha9712/how-does-a-browser-render-a-webpage-2en8)
 
