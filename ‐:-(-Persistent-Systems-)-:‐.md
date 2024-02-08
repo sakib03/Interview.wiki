@@ -1,6 +1,17 @@
 # HTML
 
 ## How browser renders HTML and JS?
+When the browser reads the HTML document, whenever it encounters an HTML element, it creates a JS object called a Node. Eventually, all html elements will be converted to a Node. After the browser has created nodes from the HTML document, it has to create a "tree-like" structure of these node objects.
+
+Steps involved in HTML page rendering:
+* Construction of DOM
+* Construction of CSSOM
+* Construction of Render tree
+* Layout Phase
+* Painting Phase
+
+[Read more](https://dev.to/anuradha9712/how-does-a-browser-render-a-webpage-2en8)
+
 ## HTML forms and elements
 ## Drag and Drop
 ## Messaging API
