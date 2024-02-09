@@ -4,6 +4,8 @@
 
 [FLEXBOX FROGGY](https://flexboxfroggy.com/)
 
+[Difference between responsive design and adaptive design](https://www.geeksforgeeks.org/difference-between-responsive-design-and-adaptive-design/)
+
 
 
 
