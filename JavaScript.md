@@ -553,6 +553,45 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write a function for the following
 **Question**
 
+    let data = 'bbccceeeexdd';
+    Output - b2c3e4x1d2
+
+
+
+## Write a function for the following
+**Question**
+
+    Find duplicate value and return unique value:-
+    let data = [
+    {id:1, name: "john", city: "mumbai"},
+    {id:1, name: "john", city: "mumbai"},
+    {id:2, name: "Doe", city: "Kolkata"},
+    {id:5, name: "Kelly", city: "Delhi"},
+    {id:3, name: "Jemmy", city: "Noida"},
+    {id:4, name: "Nisham", city: "Banglore"}]
+
+
+
+## Write a function for the following
+**Question**
+
+    Write a input box once type any word, word should be display in <p> paragraph:-
+    <input type="text">
+    <p id="result">
+
+
+
+## Write a function for the following
+**Question**
+
+    Maximum repeated value return with count like {Adam:4}:-
+    var names = ["Adam", "Jeffrey", "Fabiano", "Danil", "Ben", "Adam", "Ferry", "Adam","Robert","Adam"];
+
+
+
+## Write a function for the following
+**Question**
+
 ![Question](https://github.com/sakib03/Interview/assets/17613831/982aac59-c6f7-4b63-ba10-7bc6dd0484c3)
 
 
