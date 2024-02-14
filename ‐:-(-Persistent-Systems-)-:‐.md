@@ -45,9 +45,17 @@ The Messaging API lets you develop two-way communication between your service an
 # CSS
 
 ## Responsive vs Adoptive web page
-Answer present in **CSS Page** under `CSS Basics` link.
+Search your answer [here](https://github.com/learning-zone/css-basics)
 
 ## Creating responsive template
+To create a responsive template we need to remember the following:
+RWD Viewport
+RWD
+RWD
+RWD
+
+[](https://www.w3schools.com/css/css_rwd_templates.asp)
+
 ## Basic CSS concepts: positioning, Units, CSS Grid, Flexbox
 ## Basic understanding of CSS pre-processors
 ## Nesting of style classes
