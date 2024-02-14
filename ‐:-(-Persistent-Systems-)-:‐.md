@@ -50,11 +50,12 @@ Search your answer [here](https://github.com/learning-zone/css-basics)
 ## Creating responsive template
 To create a responsive template we need to remember the following:
 RWD Viewport
-RWD
-RWD
-RWD
-
-[](https://www.w3schools.com/css/css_rwd_templates.asp)
+RWD Grid View
+RWD Media Queries
+RWD Images
+RWD Videos
+RWD Frameworks (Bootstrap, etc.)
+RWD [more](https://www.w3schools.com/css/css_rwd_templates.asp)
 
 ## Basic CSS concepts: positioning, Units, CSS Grid, Flexbox
 ## Basic understanding of CSS pre-processors
