@@ -48,7 +48,7 @@ The Messaging API lets you develop two-way communication between your service an
 Search your answer [here](https://github.com/learning-zone/css-basics)
 
 ## Creating responsive template
-To create a responsive template we need to remember the following:
+To create a responsive template we need to consider the following:
 * RWD Viewport
 * RWD Grid View
 * RWD Media Queries
