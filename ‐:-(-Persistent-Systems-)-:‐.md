@@ -44,7 +44,7 @@ The Messaging API lets you develop two-way communication between your service an
 
 # CSS
 
-## Responsive vs Adoptive web page
+## Responsive vs Adaptive web page
 Search your answer [here](https://github.com/learning-zone/css-basics)
 
 ## Creating responsive template
