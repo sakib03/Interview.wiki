@@ -548,6 +548,34 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
     arr1[2] and arr2[2] is common
     try to create solution the above problem */
 
+**Answer**
+
+    function check(s1, s2){
+        var map = new Map();
+        for (var i = 0; i < s1.length; i++){
+            if(map.has(s1[i].charCodeAt(0))){
+                map[s1[i].charCodeAt(0)]++;
+            } else {
+                map[s1[i].charCodeAt(0)]=1;
+            }
+        }
+        for (var i = 0; i < s2.length; i++)
+            if (map[s2[i].charCodeAt(0)] > 0)
+                return true;
+
+        return false;
+    }
+
+    let array = [];
+    function equalityCheck(arr1, arr2){
+        for(let index = 0; index < arr1.length; index++){
+            check(arr1[index], arr2[index]) ? array.push("yes") : array.push("no");
+        }
+    }
+    equalityCheck(arr1, arr2);
+
+    console.log(array);
+
 
 
 ## Write a function for the following
