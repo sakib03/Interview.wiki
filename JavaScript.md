@@ -615,6 +615,18 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
     Maximum repeated value return with count like {Adam:4}:-
     var names = ["Adam", "Jeffrey", "Fabiano", "Danil", "Ben", "Adam", "Ferry", "Adam","Robert","Adam"];
 
+**Answer**
+
+    let name = {};
+    names.map(value => {
+        if (Object.keys(name).includes(value)){
+            name[value] = name[value]+1;
+        } else {
+            name[value] = 1;
+        }
+    });
+    console.log(name);
+
 
 
 ## Write a function for the following
