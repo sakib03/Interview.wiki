@@ -589,6 +589,22 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write a function for the following
 **Question**
 
+    var temp = 34567
+    Output - 3,4,5,6,7
+
+**Answer**
+
+    function convertToCommaSeperated(){
+        const value = Array.from(temp.toString()).toString();
+        console.log(value);
+    }
+    convertToCommaSeperated(temp);
+
+
+
+## Write a function for the following
+**Question**
+
     Find duplicate value and return unique value:-
     let data = [
     {id:1, name: "john", city: "mumbai"},
