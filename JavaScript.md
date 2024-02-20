@@ -28,6 +28,10 @@
 
 [What are Pure Functions and Side Effects in JavaScript?](https://blog.greenroots.info/what-are-pure-functions-and-side-effects-in-javascript)
 
+[What Is Data Encryption: Types, Algorithms, Techniques and Methods](https://www.simplilearn.com/data-encryption-methods-article)
+
+[What Is SHA-256 Algorithm: How it Works and Applications](https://www.simplilearn.com/tutorials/cyber-security-tutorial/sha-256-algorithm)
+
 [Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
 
 
