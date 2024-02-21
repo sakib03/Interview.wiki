@@ -176,6 +176,34 @@
 
     export default Child;
 
+## Show top 5 record by fetching the following API "https://jsonplaceholder.typicode.com/todos"
+
+**App.js**
+
+    import "./styles.css";
+    import React, { useState, useEffect } from "react";
+
+    export const context = React.createContext();
+    export default function App() {
+      const [data, setData] = useState();
+
+      useEffect(() => {
+        fetch("https://jsonplaceholder.typicode.com/todos")
+          .then((response) => response.json())
+          .then((json) => {
+            setData(json);
+          });
+      }, []);
+
+      return (
+        <div className="App">
+          {data?.slice(0, 5).map((item) => (
+            <div key={item.id}>{JSON.stringify(item)}</div>
+          ))}
+        </div>
+      );
+    }
+
 
 
 
