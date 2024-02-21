@@ -130,6 +130,53 @@
 	});
 
 
+## let languages = ["Javascript", "Python"]; ---> My favorite lang is : null ---> Change the output to show fav programming lang using context API. Default fav lang should be first element of array when toggle is clicked it should show other language
+
+**App.js**
+
+    import "./styles.css";
+    import React, { useState } from "react";
+    import Child from "./Child";
+
+    export const Context = React.createContext();
+    export default function App() {
+      let languages = ["Javascript", "Python"];
+      let [count, setCount] = useState(-1);
+
+      return (
+        <div className="App">
+          <Context.Provider value={languages[count]}>
+            <button
+              onClick={() =>
+                setCount(count >= languages.length - 1 ? 0 : count + 1)
+              }
+            >
+              Toggle
+            </button>
+            <Child />
+          </Context.Provider>
+        </div>
+      );
+    }
+
+**Child.js**
+
+    import React, { useContext } from "react";
+    import { Context } from "./App";
+
+    function Child() {
+      const languages = useContext(Context);
+
+      return (
+        <div>
+          <h1>My favourite lang is: {languages}</h1>
+        </div>
+      );
+    }
+
+    export default Child;
+
+
 
 
 
