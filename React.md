@@ -204,6 +204,25 @@
       );
     }
 
+## Font size should increase/decrease on click of plus/minus button
+
+**App.js**
+
+   import "./styles.css";
+    import React, { useState } from "react";
+
+    export const context = React.createContext();
+    export default function App() {
+      const [fontSize, setFontSize] = useState(16);
+      return (
+        <div className="App">
+          <button onClick={() => setFontSize(fontSize + 1)}>Plus</button>
+          <button onClick={() => setFontSize(fontSize - 1)}>Minus</button>
+          <h1 style={{ fontSize }}>Hello CodeSandbox</h1>
+        </div>
+      );
+    }
+
 
 
 
