@@ -204,11 +204,11 @@
       );
     }
 
-## Font size should increase/decrease on click of plus/minus button
+## Font size should increase/decrease on the click of plus/minus button
 
 **App.js**
 
-   import "./styles.css";
+    import "./styles.css";
     import React, { useState } from "react";
 
     export const context = React.createContext();
