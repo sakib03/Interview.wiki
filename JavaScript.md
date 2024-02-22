@@ -683,7 +683,39 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 ## Write a function for the following
 **Question**
+
 ![Question](https://github.com/sakib03/Interview/assets/17613831/a617a994-9ace-4e7e-8917-1c2594e3060e)
+
+**Answer**
+
+    class Calculator{
+        constructor(){
+            this.value = 0;
+        }
+
+        add(number){
+            this.value += number;
+            return this;
+        }
+
+        subtract(number){
+            this.value -= number;
+            return this;
+        }
+
+        print(){
+            console.log(this.value);
+        }
+    }
+    class ScientificCalculator extends Calculator{
+        square(){
+            this.value *= this.value;
+            return this;
+        }
+    }
+
+    const s = new ScientificCalculator;
+    s.add(10).subtract(5).square().print();
 
 
 
