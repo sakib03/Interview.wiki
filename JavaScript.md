@@ -663,6 +663,12 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 
+## Write a function for the following
+**Question**
+![Question](https://github.com/sakib03/Interview/assets/17613831/a617a994-9ace-4e7e-8917-1c2594e3060e)
+
+
+
 
 
 ***
