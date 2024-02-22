@@ -538,6 +538,24 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
         };
     }
 
+    ----------------- OR -----------------
+
+    function plus(res) {
+        return {
+            plus(val){
+                res += val;
+                return this;
+            },
+            minus(val){
+                res -= val;
+                return this;
+            },
+            getResult() {
+                return res;
+            },
+        };
+    }
+
 
 
 ## Write a function for the following
