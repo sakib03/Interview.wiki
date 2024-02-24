@@ -553,3 +553,25 @@
     * should display list of counties
     */
     console.log(getCounties('Alaska'));
+
+**Answer**
+
+    const getCounties = (state: string) => {
+        /*
+        * function to display count of counties
+        */
+        let countyCount = countyByState.filter(
+            (countyObj) => countyObj.State === state
+        ).length;
+        return `${state}(${countyCount})`;
+
+        /*
+        * function to display list of counties
+        */
+        let countyList = countyByState
+            .filter((countyObj) => countyObj.State === state)
+            .map((countyItem) => countyItem.County)
+            .join(", ");
+        return `${state}(${countyList})`;
+    };
+    console.log(getCounties("Alaska"));
