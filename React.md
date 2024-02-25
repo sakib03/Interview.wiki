@@ -18,6 +18,8 @@
 
 [Optimizing performance in a React app](https://blog.logrocket.com/optimizing-performance-react-app/)
 
+[Code-Splitting](https://legacy.reactjs.org/docs/code-splitting.html)
+
 [React redux-toolkit with Redux Saga](https://najm-eddine-zaga.medium.com/react-redux-toolkit-with-redux-saga-a1439075743d)
 
 [How to test a Component’s CSS styles with React-Testing-Library (RTL) and Styled Components.](https://the-teacher.medium.com/how-to-test-a-react-components-css-styles-with-react-testing-library-rtl-styled-components-43f744334528)
