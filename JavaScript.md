@@ -457,7 +457,47 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Print star patterns
 ## Print pyramid
 ## Write own map function
+
+    const array = [1,2,3,4,5];
+
+    // Original Map Function
+    array.map((number, index, array) => console.log(number, index, array));
+
+    // Own Map Function
+    Array.prototype.myMap = function(callback){
+        let newArray = [];
+        for(let index = 0; index < this.length; index++){
+            newArray.push(callback(this[index], index, this));
+        }
+        return newArray;
+    }
+    array.myMap((number, index, array) => console.log(number, index, array));
+
+
+
 ## Write own filter function
+
+    const array = [1,2,3,4,5];
+
+    // Original Filter Function
+    const filterArray = array.filter((number, index, array) => number > 3);
+    console.log(filterArray);
+
+    // Own Filter Function
+    Array.prototype.myFilter = function(callback){
+        let newArray = [];
+        for(let index = 0; index < this.length; index++){
+            if(!!callback(this[index], index, this)){
+                newArray.push(this[index]);
+            }
+        }
+        return newArray;
+    }
+    const newFilterArray = array.myFilter((number, index, array) => number > 3);
+    console.log(newFilterArray);
+
+
+
 ## Remove nested array from an array and Print all values in one array
 ## Convert TypeScript to JavaScript
 ## Given two strings, return true if they are anagrams of one another
