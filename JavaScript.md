@@ -692,7 +692,6 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 **Answer**
 
-    let data = 'bbccceeeexdd';
     function encrypt(data){
         let map = new Map();
         for(let i = 0; i < data.length; i++){
