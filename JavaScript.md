@@ -767,15 +767,6 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write a function for the following
 **Question**
 
-    Write a input box once type any word, word should be display in <p> paragraph:-
-    <input type="text">
-    <p id="result">
-
-
-
-## Write a function for the following
-**Question**
-
     Maximum repeated value return with count like {Adam:4}:-
     var names = ["Adam", "Jeffrey", "Fabiano", "Danil", "Ben", "Adam", "Ferry", "Adam","Robert","Adam"];
 
@@ -790,6 +781,15 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
         }
     });
     console.log(name);
+
+
+
+## Write a function for the following
+**Question**
+
+    Write a input box once type any word, word should be display in <p> paragraph:-
+    <input type="text">
+    <p id="result">
 
 
 
