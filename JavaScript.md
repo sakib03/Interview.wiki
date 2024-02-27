@@ -735,6 +735,33 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
     {id:3, name: "Jemmy", city: "Noida"},
     {id:4, name: "Nisham", city: "Banglore"}]
 
+**Answer**
+
+    function createUnique(data){
+        const arr = [];
+        data.map(item => {
+            const strObj = JSON.stringify(item);
+            if(!JSON.stringify(arr).includes(strObj)){
+                arr.push(item);
+            }
+        });
+        console.log(arr);
+    }
+
+    // ------------------ OR -----------------
+
+    function createUnique(data){
+        const arr = [];
+        data.map(item => {
+            if(arr?.every(obj => obj.id !== item.id)){
+                arr.push(item);
+            }
+        });
+        console.log(arr);
+    }
+
+    createUnique(data)
+
 
 
 ## Write a function for the following
