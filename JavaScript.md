@@ -499,8 +499,29 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 ## Remove nested array from an array and Print all values in one array
-## Convert TypeScript to JavaScript
+
+    const array = [[1,2],[3,4],[5]];
+    console.log(array.flat());
+
+
+
 ## Given two strings, return true if they are anagrams of one another
+
+    function anagrams(str1, str2){
+        const array = [];
+        Array.from(str1).map(char => {
+            if(str2.includes(char)){
+                array.push(true);
+            } else {
+                array.push(false);
+            }
+        });
+        return array.every(char => char);
+    }
+    console.log(anagrams("ote", "two"));
+
+
+
 ## Given a string, reverse each word in the sentence
 
 	var string = "Welcome to this Javascript Guide!";
@@ -550,6 +571,29 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 
 ## Write a function to create a new array of objects with consolidated values of FullName & Address from an existing array of objects having values like Name, FirstName, LastName, Street, City & PIN.
+
+    const details = [{
+        firstname: "Roshanara",
+        lastname: "Shaikh",
+        city: "Mumbai",
+        pin: "400020",
+    },
+    {
+        firstname: "Sakib",
+        lastname: "Shaikh",
+        city: "Navi Mumbai",
+        pin: "410210",
+    }];
+    const newDetails = details.map(detail => {
+        const object = {
+            fullname: `${detail.firstname} ${detail.lastname}`,
+            address: `${detail.city} ${detail.pin}`,
+        };
+        return object;
+    });
+    console.log(newDetails);
+
+
 
 ## Write a function for the following
 **Question**
@@ -645,6 +689,22 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
     let data = 'bbccceeeexdd';
     Output - b2c3e4x1d2
+
+**Answer**
+
+    let data = 'bbccceeeexdd';
+    function encrypt(data){
+        let map = new Map();
+        for(let i = 0; i < data.length; i++){
+            if(map.has(data[i].charAt(0))){
+                map.set(data[i], map.get(data[i])+1);
+            } else {
+                map.set(data[i], 1);
+            }
+        }
+        return Array.from(map).toString().replace(/,/g, "");
+    }
+    console.log(encrypt(data));
 
 
 
