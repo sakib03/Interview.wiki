@@ -6,23 +6,37 @@
 
 [Angular-Interview-Questions](https://github.com/Yonet/Angular-Interview-Questions)
 
-[RxJS: (Angular folks - Few operator to know !)](https://blog.angular-university.io/rxjs-higher-order-mapping/)
-
 [ANGULAR EVOLUTION – VERSION 1 TO VERSION 9 | VERSION UPDATES](https://www.teclogiq.com/blog/angular-evolution-version1-to-version8/)
 
 [Angular History](https://www.ngdevelop.tech/angular/history/)
 
 [Angular Architecture Pattern](https://medium.com/nonstopio/angular-architecture-pattern-bc69f9c3372c#:~:text=Angular%20architecture%20is%20defined%20in,also%20called%20High%2DLevel%20Architecture.)
 
-[Angular and Observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282#:~:text=Angular%20uses%20the%20Observer%20pattern,promises%2C%20but%20with%20some%20differences.)
-
-[Angular Routing Events](https://medium.com/@TheAkshayKolte/angular-routing-events-e914478c9c)
+[The Missing Introduction to Angular and Modern Design Patterns](https://medium.com/ngx-rocket/the-missing-introduction-to-angular-and-modern-design-patterns-43e8815c2801)
 
 [Building blocks of Angular](https://medium.com/bycodegarage/building-blocks-of-angular-eafbb289b6d6)
 
-[The Missing Introduction to Angular and Modern Design Patterns](https://medium.com/ngx-rocket/the-missing-introduction-to-angular-and-modern-design-patterns-43e8815c2801)
+[An intro to Observables and how they are different from promises](https://www.freecodecamp.org/news/what-are-observables-how-they-are-different-from-promises/)
+
+[Angular and Observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282#:~:text=Angular%20uses%20the%20Observer%20pattern,promises%2C%20but%20with%20some%20differences.)
+
+[RxJS: (Angular folks - Few operator to know !)](https://blog.angular-university.io/rxjs-higher-order-mapping/)
+
+[Angular Reactive Templates with ngIf and the Async Pipe](https://blog.angular-university.io/angular-reactive-templates/)
+
+[How to use mergeMap and forkJoin to handle multiple API requests in Angular](https://dev.to/mana95/how-to-use-mergemap-and-forkjoin-to-handle-multiple-api-requests-in-angular-412p#:~:text=In%20Angular%2C%20the%20subscribe%20operator,by%20utilizing%20mergeMap%20and%20forkJoin)
+
+[How To Use ForkJoin — Angular Example](https://levelup.gitconnected.com/how-to-use-forkjoin-angular-example-fadfe00d71cf)
 
 [Top 10 ways to use Interceptors in Angular](https://medium.com/angular-in-depth/top-10-ways-to-use-interceptors-in-angular-db450f8a62d6)
+
+[Sharing modules](https://angular.io/guide/sharing-ngmodules)
+
+[HTTP - Intercept requests and responses](https://angular.io/guide/http-intercept-requests-and-responses)
+
+[Add multiple HTTP Interceptors to Angular Application](https://stackoverflow.com/questions/45633102/add-multiple-http-interceptors-to-angular-application)
+
+[Angular Routing Events](https://medium.com/@TheAkshayKolte/angular-routing-events-e914478c9c)
 
 
 
