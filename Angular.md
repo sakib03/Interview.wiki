@@ -22,19 +22,19 @@
 
 [RxJS: (Angular folks - Few operator to know !)](https://blog.angular-university.io/rxjs-higher-order-mapping/)
 
-[Angular Reactive Templates with ngIf and the Async Pipe](https://blog.angular-university.io/angular-reactive-templates/)
-
 [How to use mergeMap and forkJoin to handle multiple API requests in Angular](https://dev.to/mana95/how-to-use-mergemap-and-forkjoin-to-handle-multiple-api-requests-in-angular-412p#:~:text=In%20Angular%2C%20the%20subscribe%20operator,by%20utilizing%20mergeMap%20and%20forkJoin)
 
 [How To Use ForkJoin — Angular Example](https://levelup.gitconnected.com/how-to-use-forkjoin-angular-example-fadfe00d71cf)
 
-[Top 10 ways to use Interceptors in Angular](https://medium.com/angular-in-depth/top-10-ways-to-use-interceptors-in-angular-db450f8a62d6)
+[Angular Reactive Templates with ngIf and the Async Pipe](https://blog.angular-university.io/angular-reactive-templates/)
 
 [Sharing modules](https://angular.io/guide/sharing-ngmodules)
 
-[HTTP - Intercept requests and responses](https://angular.io/guide/http-intercept-requests-and-responses)
+[Top 10 ways to use Interceptors in Angular](https://medium.com/angular-in-depth/top-10-ways-to-use-interceptors-in-angular-db450f8a62d6)
 
 [Add multiple HTTP Interceptors to Angular Application](https://stackoverflow.com/questions/45633102/add-multiple-http-interceptors-to-angular-application)
+
+[HTTP - Intercept requests and responses](https://angular.io/guide/http-intercept-requests-and-responses)
 
 [Angular Routing Events](https://medium.com/@TheAkshayKolte/angular-routing-events-e914478c9c)
 
