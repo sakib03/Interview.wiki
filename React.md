@@ -28,6 +28,12 @@
 
 [The Complete Guide to Micro Frontend with React.js for 2022](https://dev.to/devsmitra/the-complete-guide-to-micro-frontend-with-reactjs-for-2022-36b2)
 
+[Microfrontend with Webpack Module Federation](https://senuravihanjayadeva.medium.com/microfrontend-with-webpack-module-federation-cd5e37625fb9)
+
+[Micro-frontends with Module Federation](https://luiscameroon.medium.com/micro-frontends-with-module-federation-d5d9e135b0f1)
+
+[Understanding Module Federation: A Deep Dive](https://scriptedalchemy.medium.com/understanding-webpack-module-federation-a-deep-dive-efe5c55bf366)
+
 
 
 
