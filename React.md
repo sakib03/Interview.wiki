@@ -231,6 +231,30 @@
       );
     }
 
+# Create counter with increment/decrement functionality
+
+    import "./styles.css";
+    import React, { useState } from "react";
+
+    export default function App() {
+      let [counter, setCounter] = useState(0);
+
+      const incrementCounter = () => {
+        setCounter(counter++);
+      };
+      const decrementCounter = () => {
+        setCounter(counter--);
+      };
+
+      return (
+        <div>
+          <h1>{counter}</h1>
+          <button onClick={() => incrementCounter()}>Increment</button>
+          <button onClick={() => decrementCounter()}>Decrement</button>
+        </div>
+      );
+    }
+
 
 
 
