@@ -233,6 +233,8 @@
 
 # Create counter with increment/decrement functionality
 
+**App.js**
+
     import "./styles.css";
     import React, { useState } from "react";
 
