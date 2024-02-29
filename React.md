@@ -237,13 +237,13 @@
     import React, { useState } from "react";
 
     export default function App() {
-      let [counter, setCounter] = useState(0);
+      const [counter, setCounter] = useState(0);
 
       const incrementCounter = () => {
-        setCounter(counter++);
+        setCounter(counter + 1);
       };
       const decrementCounter = () => {
-        setCounter(counter--);
+        setCounter(counter - 1);
       };
 
       return (
