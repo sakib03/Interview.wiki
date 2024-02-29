@@ -32,6 +32,8 @@
 
 [What Is SHA-256 Algorithm: How it Works and Applications](https://www.simplilearn.com/tutorials/cyber-security-tutorial/sha-256-algorithm)
 
+[OAuth vs JWT (JSON Web Tokens): An In-Depth Comparison](https://supertokens.com/blog/oauth-vs-jwt)
+
 [Understanding package.json versioning](https://spfx-app.dev/understanding-packagejson-versioning)
 
 
