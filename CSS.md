@@ -6,6 +6,8 @@
 
 [Difference between responsive design and adaptive design](https://www.geeksforgeeks.org/difference-between-responsive-design-and-adaptive-design/)
 
+[Understanding CSS BEM](https://codeburst.io/understanding-css-bem-naming-convention-a8cca116d252)
+
 
 
 
