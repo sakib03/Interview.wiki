@@ -176,8 +176,8 @@
 
         return (
             <div>
-            <h1>My favourite lang is: {languages[count]}</h1>
-            <button onClick={() => setCount(value)}>Toggle</button>
+                <h1>My favourite lang is: {languages[count]}</h1>
+                <button onClick={() => setCount(value)}>Toggle</button>
             </div>
         );
     }
