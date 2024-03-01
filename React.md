@@ -143,24 +143,22 @@
 **App.js**
 
     import "./styles.css";
-    import React, { useState } from "react";
+    import React, { useState, createContext } from "react";
     import Child from "./Child";
 
-    export const Context = React.createContext();
+    export const Context = createContext();
     export default function App() {
-      let languages = ["Javascript", "Python"];
-      let [count, setCount] = useState(-1);
+      const languages = ["Javascript", "Python"];
+      const [count, setCount] = useState(0);
+      const contextObj = {
+        languages,
+        count,
+        setCount,
+      };
 
       return (
         <div className="App">
-          <Context.Provider value={languages[count]}>
-            <button
-              onClick={() =>
-                setCount(count >= languages.length - 1 ? 0 : count + 1)
-              }
-            >
-              Toggle
-            </button>
+          <Context.Provider value={contextObj}>
             <Child />
           </Context.Provider>
         </div>
@@ -169,20 +167,24 @@
 
 **Child.js**
 
-    import React, { useContext } from "react";
+    import React, { useContext, useState } from "react";
     import { Context } from "./App";
 
     function Child() {
-      const languages = useContext(Context);
+        const { languages, count, setCount } = useContext(Context);
+        const value = count >= languages.length - 1 ? 0 : count + 1;
 
-      return (
-        <div>
-          <h1>My favourite lang is: {languages}</h1>
-        </div>
-      );
+        return (
+            <div>
+            <h1>My favourite lang is: {languages[count]}</h1>
+            <button onClick={() => setCount(value)}>Toggle</button>
+            </div>
+        );
     }
 
     export default Child;
+
+
 
 ## Show top 5 record by fetching the following API "https://jsonplaceholder.typicode.com/todos"
 
