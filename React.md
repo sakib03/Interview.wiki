@@ -166,8 +166,8 @@
 
     import React from "react";
 
-    function Child(props) {
-        const { languages, count, setCount } = props.propDrillingObj;
+    function Child({ propDrillingObj }) {
+        const { languages, count, setCount } = propDrillingObj;
         const value = count >= languages.length - 1 ? 0 : count + 1;
 
         return (
