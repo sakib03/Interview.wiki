@@ -140,6 +140,47 @@
 
 ## Using Prop Drilling: let languages = ["Javascript", "Python"]; ---> My favorite lang is : null ---> Change the output to show fav programming lang. Default fav lang should be first element of array when toggle is clicked it should show other language
 
+**App.js**
+
+    import "./styles.css";
+    import React, { useState } from "react";
+    import Child from "./Child";
+
+    export default function App() {
+      const languages = ["Javascript", "Python"];
+      const [count, setCount] = useState(0);
+      const propDrillingObj = {
+        languages,
+        count,
+        setCount,
+      };
+
+      return (
+        <div className="App">
+          <Child propDrillingObj={propDrillingObj} />
+        </div>
+      );
+    }
+
+**Child.js**
+
+    import React from "react";
+
+    function Child(props) {
+        const { languages, count, setCount } = props.propDrillingObj;
+        const value = count >= languages.length - 1 ? 0 : count + 1;
+
+        return (
+            <div>
+                <h1>My favourite lang is: {languages[count]}</h1>
+                <button onClick={() => setCount(value)}>Toggle</button>
+            </div>
+        );
+    }
+
+    export default Child;
+
+
 
 ## Using Context API: let languages = ["Javascript", "Python"]; ---> My favorite lang is : null ---> Change the output to show fav programming lang. Default fav lang should be first element of array when toggle is clicked it should show other language
 
