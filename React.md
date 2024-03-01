@@ -138,7 +138,10 @@
 	});
 
 
-## let languages = ["Javascript", "Python"]; ---> My favorite lang is : null ---> Change the output to show fav programming lang using context API. Default fav lang should be first element of array when toggle is clicked it should show other language
+## Using Prop Drilling: let languages = ["Javascript", "Python"]; ---> My favorite lang is : null ---> Change the output to show fav programming lang. Default fav lang should be first element of array when toggle is clicked it should show other language
+
+
+## Using Context API: let languages = ["Javascript", "Python"]; ---> My favorite lang is : null ---> Change the output to show fav programming lang. Default fav lang should be first element of array when toggle is clicked it should show other language
 
 **App.js**
 
