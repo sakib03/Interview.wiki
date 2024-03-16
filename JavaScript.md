@@ -2,6 +2,8 @@
 
 [LeetCode](https://leetcode.com/)
 
+[HackerRank](https://www.hackerrank.com/dashboard)
+
 [Preparing for a Frontend Interview](https://learn.codevolution.dev/p/preparing-for-a-frontend-interview)
 
 [JavaScript Interview Questions & Answers](https://github.com/sudheerj/javascript-interview-questions)
