@@ -823,6 +823,49 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 ## Write a function for the following
 **Question**
+    
+    Write a FizzBuzz function for input number 15
+    Output as follow:
+    1
+    2
+    Fizz
+    4
+    Buzz
+    Fizz
+    7
+    8
+    Fizz
+    Buzz
+    11
+    Fizz
+    13
+    14
+    FizzBuzz
+
+**Answer**
+
+    function fizzBuzz(n) {
+        let fizz = 'Fizz';
+        let buzz = 'Buzz';
+        for (let i = 1; i <= n; i++) {
+            if(i % 3 === 0 || i % 5 === 0){
+                console.log(`${i % 3 === 0 ? fizz : ''}${i % 5 === 0 ? buzz : ''}`);
+            } else {
+                console.log(i);
+            }
+            // if(i % 3 === 0 || i % 5 === 0){
+            //     i % 3 === 0 ? i % 5 === 0 ? console.log(fizz + buzz) : console.log(fizz) : console.log(buzz);
+            // } else {
+            //     console.log(i);
+            // }
+        }
+    }
+    fizzBuzz(15);
+
+
+
+## Write a function for the following
+**Question**
 
     Write a input box once type any word, word should be display in <p> paragraph:-
     <input type="text">
