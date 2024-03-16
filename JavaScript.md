@@ -823,9 +823,13 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 
 ## Write a function for the following
 **Question**
-    
-    Write a fizzBuzz function for input number 15:-
-    Output as follow:
+
+    Scenario:
+    Print 'Fizz' for multiple of '3'. 
+    Print 'Buzz' for multiple of '5'.
+    Print 'FizzBuzz' for multiple of both '3' & '5'.
+
+    Output as follows for the input number '15':
     1
     2
     Fizz
