@@ -824,7 +824,7 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
 ## Write a function for the following
 **Question**
     
-    Write a FizzBuzz function for input number 15
+    Write a fizzBuzz function for input number 15:-
     Output as follow:
     1
     2
@@ -853,11 +853,6 @@ JavaScript is a **dynamic type language**, means you don't need to specify type 
             } else {
                 console.log(i);
             }
-            // if(i % 3 === 0 || i % 5 === 0){
-            //     i % 3 === 0 ? i % 5 === 0 ? console.log(fizz + buzz) : console.log(fizz) : console.log(buzz);
-            // } else {
-            //     console.log(i);
-            // }
         }
     }
     fizzBuzz(15);
