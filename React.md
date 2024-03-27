@@ -305,6 +305,51 @@
       );
     }
 
+## Create timer with start, pause, resume & reset buttons
+
+**App.js**
+
+    import "./styles.css";
+    import React, { useState } from "react";
+
+    export default function App() {
+      const [timer, setTimer] = useState(0);
+      const [timerInterval, setTimerInterval] = useState(null);
+
+      const createInterval = () => {
+        return setInterval(() => setTimer((prevTimer) => prevTimer + 1), 1000);
+      };
+      const startTimer = () => {
+        if (!timer) {
+          setTimerInterval(createInterval());
+        }
+      };
+      const pauseTimer = () => {
+        clearInterval(timerInterval);
+        setTimerInterval(null);
+      };
+      const resumeTimer = () => {
+        if (!timerInterval && timer) {
+          setTimerInterval(createInterval());
+        }
+      };
+      const resetTimer = () => {
+        clearInterval(timerInterval);
+        setTimerInterval(null);
+        setTimer(0);
+      };
+
+      return (
+        <div className="App">
+          <div>{timer}</div>
+          <button onClick={() => startTimer()}> Start </button>
+          <button onClick={() => pauseTimer()}> Pause </button>
+          <button onClick={() => resumeTimer()}> Resume </button>
+          <button onClick={() => resetTimer()}> Reset </button>
+        </div>
+      );
+    }
+
 
 
 
