@@ -279,7 +279,7 @@
       );
     }
 
-# Create counter with increment/decrement functionality
+## Create counter with increment/decrement functionality
 
 **App.js**
 
