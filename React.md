@@ -16,6 +16,8 @@
 
 [When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
 
+[Context API Mistakes to Avoid](https://letsusetech.com/this-context-api-mistake-ruins-your-whole-react-app-all-components-re-render)
+
 [Optimizing performance in a React app](https://blog.logrocket.com/optimizing-performance-react-app/)
 
 [Code-Splitting](https://legacy.reactjs.org/docs/code-splitting.html)
