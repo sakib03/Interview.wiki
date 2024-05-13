@@ -379,6 +379,9 @@ The single purpose of a decorator in Angular is to attach metadata to a class.
 ## ReadOnly TypeScript
 ## What are Generics (in TypeScript)? How can we give some constraints to the Generic parameter?
 ## What is TypeScript interface and how does it behave at compile time and run time?
+## What are TypeScript utility type?
+## What are generics in TypeScript?
+## What is the difference between 'unknown' and 'any' type in TypeScript?
 
 
 
